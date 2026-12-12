@@ -6,8 +6,8 @@
 .DESCRIPTION
   For each selected plugin this script:
     1. Forks the real upstream into lilasrepo (preserves the GitHub "forked from" badge).
-    2. Pushes the TC_forward/<plugin> source onto the fork's `main` (source code visible).
-    3. Zips the built TC_plugin/<InternalName> staging tree and cuts a `v<ver>-<ApiSuffix>` release.
+    2. Pushes the TC/<plugin> source onto the fork's `main` (source code visible).
+    3. Zips the built TC_deploy/<InternalName> staging tree and cuts a `v<ver>-<ApiSuffix>` release.
   Then it regenerates the single pluginmaster.json (served raw from lilasrepo/DalamudPlugins)
   containing every plugin that currently has a published release.
 
@@ -71,7 +71,7 @@ if ((-not $ApiLevel) -or (-not $ApiSuffix) -or (-not $GamePatch)) {
   if (-not $GamePatch) { $GamePatch = if ($tcCfg -and $tcCfg.game_patch) { [string]$tcCfg.game_patch } else { Write-Warning "tc-runtime.json not found/has no game_patch under -SourceRoot; omitting the game version from release notes"; '' } }
 }
 
-# ---- authoritative plugin table (Src = TC_forward dir, Stage = TC_plugin/InternalName dir, Up = upstream owner/repo) ----
+# ---- authoritative plugin table (Src = TC dir, Stage = TC_deploy/InternalName dir, Up = upstream owner/repo) ----
 $Table = @(
   @{ Src='AntiAfkKick';          Stage='AntiAfkKick';        Up='NightmareXIV/AntiAfkKick' }
   @{ Src='Artisan';              Stage='Artisan';            Up='PunishXIV/Artisan' }
@@ -196,7 +196,7 @@ function Write-Utf8NoBom([string]$path,[string]$text){
 # Layer-1 frozen-version guard: a refresh that changes a plugin's BUILD but NOT its AssemblyVersion
 # publishes as a same-tag --clobber, and the in-game updater (which keys on AssemblyVersion) never
 # offers it to installed clients. Stranded <=> the v<ver>-<ApiSuffix> tag already exists AND a BUILD-RELEVANT
-# file under TC_forward/<Src> changed AFTER that tag was first created (= the version's content moved
+# file under TC/<Src> changed AFTER that tag was first created (= the version's content moved
 # without the version number moving; anyone who installed the original v-build is stuck). We compare
 # against the tag's CREATION time (which a --clobber does NOT advance), so the warning persists after a
 # clobber until the operator actually bumps + cuts a new tag (then the window resets and it self-clears).
@@ -279,11 +279,11 @@ $staleMap = @{}        # Stage -> note (populated by the pre-flight below)
 if (-not $ManifestOnly) {
   foreach ($p in $selected) {
     $repo = $p.Up.Split('/')[-1]
-    $man  = Get-StageManifest (Join-Path $SourceRoot ("TC_plugin\" + $p.Stage))
+    $man  = Get-StageManifest (Join-Path $SourceRoot ("TC_deploy\" + $p.Stage))
     if (-not $man) { continue }
     $ver = [string]$man.Data.AssemblyVersion
     $tag = "v$ver-$ApiSuffix"
-    $st  = Test-StaleRepublish $repo $tag ("TC_forward/" + $p.Src) $SourceRoot
+    $st  = Test-StaleRepublish $repo $tag ("TC/" + $p.Src) $SourceRoot
     if ($st.Stale) {
       $staleMap[$p.Stage] = $st.Note
       $staleWarnings += $p.Stage
@@ -306,8 +306,8 @@ if (-not $ManifestOnly) {
 if (-not $ManifestOnly) {
 foreach ($p in $selected) {
   $repo  = $p.Up.Split('/')[-1]
-  $stage = Join-Path $SourceRoot ("TC_plugin\" + $p.Stage)
-  $src   = Join-Path $SourceRoot ("TC_forward\" + $p.Src)
+  $stage = Join-Path $SourceRoot ("TC_deploy\" + $p.Stage)
+  $src   = Join-Path $SourceRoot ("TC\" + $p.Src)
   $r = [ordered]@{ Plugin=$p.Stage; Repo=$repo; Source='-'; Release='-'; Status='ok'; Note='' }
   try {
     Write-Host "----- $($p.Stage)  ($($p.Up) -> $Account/$repo)" -ForegroundColor White
@@ -340,7 +340,7 @@ foreach ($p in $selected) {
 
     # ---- 2. push TC source onto main ----
     if ($SkipSource) { $r.Source='skip' }
-    elseif (-not (Test-Path $src)) { $r.Source='skip'; $r.Note='no TC_forward source dir' }
+    elseif (-not (Test-Path $src)) { $r.Source='skip'; $r.Note='no TC source dir' }
     elseif ($DryRun) {
       $fresh = [bool]($FreshHistory | Where-Object { $_ -ieq $p.Src -or $_ -ieq $p.Stage -or $_ -ieq $repo })
       $r.Source = if ($fresh) { 'would-push(fresh)' } else { 'would-push' }
@@ -391,7 +391,7 @@ foreach ($p in $selected) {
 
       git -C $work add -A 2>&1 | Out-Null
       $outerSha = (& git -C $SourceRoot rev-parse --short HEAD 2>$null)
-      git -C $work -c user.name='lilasrepo' -c user.email='lilasrepo@users.noreply.github.com' commit -m "port($($p.Stage)): TC API$ApiLevel source (based on TC_forward @ $outerSha)" 2>&1 | Out-Null
+      git -C $work -c user.name='lilasrepo' -c user.email='lilasrepo@users.noreply.github.com' commit -m "port($($p.Stage)): TC API$ApiLevel source (based on TC @ $outerSha)" 2>&1 | Out-Null
       if (-not $fresh -and $LASTEXITCODE -ne 0) { $r.Source='no-change'; Write-Host "  source unchanged" }
       else {
         $pushUrl = "https://$Account`:$token@github.com/$Account/$repo.git"
@@ -433,7 +433,7 @@ foreach ($p in $selected) {
         $r.Release='updated'
       } else {
         $gameNote = if ($GamePatch) { " / game $GamePatch" } else { '' }
-        $notes = "Traditional-Chinese ($ApiSuffix / Dalamud API$ApiLevel$gameNote) port of $($man.Data.Name) $ver. Built from TC_forward."
+        $notes = "Traditional-Chinese ($ApiSuffix / Dalamud API$ApiLevel$gameNote) port of $($man.Data.Name) $ver. Built from TC."
         $c = Gh release create $tag --repo "$Account/$repo" --target main --title $title --notes $notes $zip
         if (-not $c.Ok) { throw "release create failed: $($c.Out.Trim())" }
         $r.Release='created'
@@ -456,7 +456,7 @@ $entries = @()
 $missingRelease = @()   # Layer-4: staged version has no release -> entry would silently disappear
 foreach ($p in $Table) {
   $repo  = $p.Up.Split('/')[-1]
-  $stage = Join-Path $SourceRoot ("TC_plugin\" + $p.Stage)
+  $stage = Join-Path $SourceRoot ("TC_deploy\" + $p.Stage)
   $man = Get-StageManifest $stage
   if (-not $man) { continue }
   $ver = [string]$man.Data.AssemblyVersion
