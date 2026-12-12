@@ -16,7 +16,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.12-TC13/AntiAfkKick-Dalamud.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.12-TC13/AntiAfkKick-Dalamud.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.12-TC13/AntiAfkKick-Dalamud.zip",
-  "LastUpdate": 1797087121
+  "LastUpdate": 1797088001
 },
 {
   "Author": "Taurenkey (Puni.sh)",
@@ -35,7 +35,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.3.1-TC13/Artisan.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.3.1-TC13/Artisan.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.3.1-TC13/Artisan.zip",
-  "LastUpdate": 1797087122
+  "LastUpdate": 1797088002
 },
 {
   "Author": "Herculezz, erdelf",
@@ -54,13 +54,13 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.40300-TC13/AutoDuty.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.40300-TC13/AutoDuty.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.40300-TC13/AutoDuty.zip",
-  "LastUpdate": 1797087122
+  "LastUpdate": 1797088002
 },
 {
   "Author": "Det",
   "Name": "AutoHook [TC api13]",
   "InternalName": "AutoHook",
-  "AssemblyVersion": "5.0.0.5104",
+  "AssemblyVersion": "5.0.0.5105",
   "Description": "It hooks the fish for you, can you believe it?",
   "Punchline": "Makes fishing less (or more) boring",
   "ApplicableVersion": "any",
@@ -71,10 +71,10 @@
     "Fishing"
   ],
   "IconUrl": "https://s3.puni.sh/media/plugin/47/icon-k1slevjorpo.png",
-  "DownloadLinkInstall": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5104-TC13/AutoHook.zip",
-  "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5104-TC13/AutoHook.zip",
-  "DownloadLinkTesting": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5104-TC13/AutoHook.zip",
-  "LastUpdate": 1797087122
+  "DownloadLinkInstall": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5105-TC13/AutoHook.zip",
+  "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5105-TC13/AutoHook.zip",
+  "DownloadLinkTesting": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5105-TC13/AutoHook.zip",
+  "LastUpdate": 1797088002
 },
 {
   "Author": "NightmareXIV, kawaii",
@@ -93,7 +93,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3000-TC13/AutoRetainer.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3000-TC13/AutoRetainer.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3000-TC13/AutoRetainer.zip",
-  "LastUpdate": 1797087123
+  "LastUpdate": 1797088003
 },
 {
   "Author": "KangasZ",
@@ -112,7 +112,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.6-TC13/SkipCutscene.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.6-TC13/SkipCutscene.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.6-TC13/SkipCutscene.zip",
-  "LastUpdate": 1797087123
+  "LastUpdate": 1797088003
 },
 {
   "Author": "veyn",
@@ -131,7 +131,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.7.1-TC13/BossMod.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.7.1-TC13/BossMod.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.7.1-TC13/BossMod.zip",
-  "LastUpdate": 1797087124
+  "LastUpdate": 1797088004
 },
 {
   "Author": "veyn",
@@ -150,7 +150,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1500-TC13/vnavmesh.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1500-TC13/vnavmesh.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1500-TC13/vnavmesh.zip",
-  "LastUpdate": 1797087124
+  "LastUpdate": 1797088004
 },
 {
   "Author": "croizat",
@@ -169,7 +169,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.21803-TC13/Automaton.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.21803-TC13/Automaton.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.21803-TC13/Automaton.zip",
-  "LastUpdate": 1797087125
+  "LastUpdate": 1797088005
 },
 {
   "Author": "Kouzukii",
@@ -190,7 +190,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.2-TC13/PriceInsight.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.2-TC13/PriceInsight.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.2-TC13/PriceInsight.zip",
-  "LastUpdate": 1797087125
+  "LastUpdate": 1797088005
 },
 {
   "Author": "The Combat Reborn Team",
@@ -216,7 +216,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.0.3-TC13/GatherBuddyReborn.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.0.3-TC13/GatherBuddyReborn.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.0.3-TC13/GatherBuddyReborn.zip",
-  "LastUpdate": 1797087125
+  "LastUpdate": 1797088006
 },
 {
   "Author": "Liza Carvelli",
@@ -236,7 +236,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.4-TC13/Gearsetter.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.4-TC13/Gearsetter.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.4-TC13/Gearsetter.zip",
-  "LastUpdate": 1797087126
+  "LastUpdate": 1797088006
 },
 {
   "Author": "Ice",
@@ -255,7 +255,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.700-TC13/ICE.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.700-TC13/ICE.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.700-TC13/ICE.zip",
-  "LastUpdate": 1797087126
+  "LastUpdate": 1797088007
 },
 {
   "Author": "NightmareXIV",
@@ -274,7 +274,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1302-TC13/Lifestream.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1302-TC13/Lifestream.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1302-TC13/Lifestream.zip",
-  "LastUpdate": 1797087127
+  "LastUpdate": 1797088007
 },
 {
   "Author": "UnknownX",
@@ -293,7 +293,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.25-TC13/NoClippy.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.25-TC13/NoClippy.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.25-TC13/NoClippy.zip",
-  "LastUpdate": 1797087127
+  "LastUpdate": 1797088008
 },
 {
   "Author": "NightmareXIV",
@@ -312,7 +312,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1700-TC13/NotificationMaster.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1700-TC13/NotificationMaster.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1700-TC13/NotificationMaster.zip",
-  "LastUpdate": 1797087128
+  "LastUpdate": 1797088008
 },
 {
   "Author": "kawaii, NightmareXIV, Wah",
@@ -331,7 +331,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1100-TC13/Orbwalker.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1100-TC13/Orbwalker.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1100-TC13/Orbwalker.zip",
-  "LastUpdate": 1797087128
+  "LastUpdate": 1797088009
 },
 {
   "Author": "Liza Carvelli (Puni.sh)",
@@ -353,7 +353,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.2-TC13/PalacePal.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.2-TC13/PalacePal.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.2-TC13/PalacePal.zip",
-  "LastUpdate": 1797087129
+  "LastUpdate": 1797088009
 },
 {
   "Author": "Taurenkey (Puni.sh)",
@@ -373,7 +373,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.600-TC13/PandorasBox.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.600-TC13/PandorasBox.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.600-TC13/PandorasBox.zip",
-  "LastUpdate": 1797087129
+  "LastUpdate": 1797088010
 },
 {
   "Author": "liza, qstxiv, & various contributors",
@@ -393,7 +393,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Questionable/releases/download/v15.756.3.6403-TC13/Questionable.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Questionable/releases/download/v15.756.3.6403-TC13/Questionable.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Questionable/releases/download/v15.756.3.6403-TC13/Questionable.zip",
-  "LastUpdate": 1797087129
+  "LastUpdate": 1797088010
 },
 {
   "Author": "Taurenkey, Kagekazu",
@@ -414,7 +414,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Saucy/releases/download/v2.1.1.15-TC13/Saucy.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Saucy/releases/download/v2.1.1.15-TC13/Saucy.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Saucy/releases/download/v2.1.1.15-TC13/Saucy.zip",
-  "LastUpdate": 1797087130
+  "LastUpdate": 1797088010
 },
 {
   "Author": "daemitus, croizat",
@@ -437,7 +437,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.703-TC13/SomethingNeedDoing.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.703-TC13/SomethingNeedDoing.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.703-TC13/SomethingNeedDoing.zip",
-  "LastUpdate": 1797087130
+  "LastUpdate": 1797088011
 },
 {
   "Author": "NightmareXIV",
@@ -457,7 +457,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3400-TC13/Splatoon.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3400-TC13/Splatoon.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3400-TC13/Splatoon.zip",
-  "LastUpdate": 1797087131
+  "LastUpdate": 1797088011
 },
 {
   "Author": "NightmareXIV",
@@ -476,7 +476,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.3-TC13/TextAdvance.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.3-TC13/TextAdvance.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.3-TC13/TextAdvance.zip",
-  "LastUpdate": 1797087131
+  "LastUpdate": 1797088012
 },
 {
   "Author": "Team Wrath",
@@ -502,7 +502,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2900-TC13/WrathCombo.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2900-TC13/WrathCombo.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2900-TC13/WrathCombo.zip",
-  "LastUpdate": 1797087132
+  "LastUpdate": 1797088012
 },
 {
   "Author": "daemitus, croizat",
@@ -522,6 +522,6 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.4.2-TC13/YesAlready.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.4.2-TC13/YesAlready.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.4.2-TC13/YesAlready.zip",
-  "LastUpdate": 1797087132
+  "LastUpdate": 1797088013
 }
 ]
