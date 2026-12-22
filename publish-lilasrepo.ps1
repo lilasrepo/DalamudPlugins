@@ -98,6 +98,7 @@ $Table = @(
   @{ Src='Saucy';                Stage='Saucy';              Up='PunishXIV/Saucy' }
   @{ Src='SomethingNeedDoing';   Stage='SomethingNeedDoing'; Up='Jaksuhn/SomethingNeedDoing' }
   @{ Src='Splatoon';             Stage='Splatoon';           Up='PunishXIV/Splatoon' }
+  @{ Src='Stylist';              Stage='Stylist';            Up='NightmareXIV/Stylist' }
   @{ Src='TextAdvance';          Stage='TextAdvance';        Up='NightmareXIV/TextAdvance' }
   @{ Src='WrathCombo';           Stage='WrathCombo';         Up='PunishXIV/WrathCombo' }
   @{ Src='YesAlready';           Stage='YesAlready';         Up='PunishXIV/YesAlready' }
