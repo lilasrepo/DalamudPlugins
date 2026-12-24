@@ -155,6 +155,19 @@ function Get-DisplayName([string]$raw){
   $base = ($raw -replace '\s*\(TC\d+\)\s*$','' -replace '\s*\[TC\s*api\d+\]\s*$','').Trim()
   return "$base [TC api$ApiLevel]"
 }
+# Split a TC version into upstream's number and the TC serial: the last component is
+# upstream_last * 100 + serial (plugin_update.py encode_tc_version). Some packager versions pad short
+# numbers with zeros (14.1202 -> 14.1202.0.0); zeros after an encoded component (>= 100) are that padding.
+function Split-TcVersion([string]$ver){
+  $n = @($ver.Split('.') | ForEach-Object { [int]$_ })
+  $i = $n.Count - 1
+  while ($i -gt 0 -and $n[$i] -eq 0) { $i-- }
+  if ($n[$i] -ge 100) { $n = @($n[0..$i]) }
+  $last = $n[-1]
+  $n[-1] = [math]::Floor($last / 100)
+  return [pscustomobject]@{ Upstream = ($n -join '.'); Serial = '{0:00}' -f ($last % 100) }
+}
+
 function New-Entry($m,[string]$repo,[string]$tag){
   $name = Get-DisplayName ([string]$m.Name)
   $dl = "https://github.com/$Account/$repo/releases/download/$tag/$($m.InternalName).zip"
@@ -319,7 +332,8 @@ foreach ($p in $selected) {
     $internal = [string]$man.Data.InternalName
     $tag = "v$ver-$ApiSuffix"
     $title = "$(Get-DisplayName ([string]$man.Data.Name)) $ver"
-    Write-Host "  manifest: InternalName=$internal  ver=$ver  tag=$tag"
+    $split = Split-TcVersion $ver
+    Write-Host "  manifest: InternalName=$internal  ver=$ver (upstream $($split.Upstream) + TC serial $($split.Serial))  tag=$tag"
 
     # Layer-1 frozen-version: flagged in the pre-flight above (soft-block already enforced for execute)
     if ($staleMap.ContainsKey($p.Stage)) {
@@ -434,7 +448,8 @@ foreach ($p in $selected) {
         $r.Release='updated'
       } else {
         $gameNote = if ($GamePatch) { " / game $GamePatch" } else { '' }
-        $notes = "Traditional-Chinese ($ApiSuffix / Dalamud API$ApiLevel$gameNote) port of $($man.Data.Name) $ver. Built from TC."
+        $notes = "Traditional-Chinese ($ApiSuffix / Dalamud API$ApiLevel$gameNote) port of $($man.Data.Name) $ver. Built from TC.`n`n" +
+                 "Upstream version $($split.Upstream), TC serial $($split.Serial). / 對應國際版 $($split.Upstream)，繁中版修訂序號 $($split.Serial)。"
         $c = Gh release create $tag --repo "$Account/$repo" --target main --title $title --notes $notes $zip
         if (-not $c.Ok) { throw "release create failed: $($c.Out.Trim())" }
         $r.Release='created'
