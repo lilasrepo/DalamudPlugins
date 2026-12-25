@@ -168,7 +168,33 @@ function Split-TcVersion([string]$ver){
   return [pscustomobject]@{ Upstream = ($n -join '.'); Serial = '{0:00}' -f ($last % 100) }
 }
 
-function New-Entry($m,[string]$repo,[string]$tag){
+# List text shown before a plugin is installed: Punchline in Chinese (its row has a fixed height), Description
+# in Chinese followed by the English original, so English search words still match. The Chinese comes from
+# TC/<Src>/tcmenu.zh-TW.json, the same text the installed plugin shows. A translation made for another English
+# text is not used: the field stays English and a warning names it.
+function Get-ListText($m,[string]$src){
+  $out = @{ Punchline = [string]$m.Punchline; Description = [string]$m.Description }
+  $f = Join-Path $SourceRoot "TC\$src\tcmenu.zh-TW.json"
+  if (-not (Test-Path -LiteralPath $f)) {
+    Write-Host "  WARNING list text: $src has no tcmenu.zh-TW.json, stays English" -ForegroundColor Yellow
+    return $out
+  }
+  $t = Get-Content -Raw -Encoding utf8 -LiteralPath $f | ConvertFrom-Json
+  foreach ($k in 'Punchline','Description') {
+    $en = $out[$k]; $zh = ([string]$t.$k.zh).Trim()
+    if (-not $en.Trim() -and -not $zh) { continue }
+    if (([string]$t.$k.en -replace "`r`n","`n").Trim() -cne ($en -replace "`r`n","`n").Trim()) {
+      Write-Host "  WARNING list text: $src $k changed upstream, stays English until tcmenu.zh-TW.json is updated" -ForegroundColor Yellow
+      continue
+    }
+    if (-not $zh) { continue }
+    $out[$k] = if ($k -eq 'Description' -and $en.Trim()) { "$zh`n`n$($en.Trim())" } else { $zh }
+  }
+  return $out
+}
+
+function New-Entry($m,[string]$repo,[string]$tag,[string]$src){
+  $text = Get-ListText $m $src
   $name = Get-DisplayName ([string]$m.Name)
   $dl = "https://github.com/$Account/$repo/releases/download/$tag/$($m.InternalName).zip"
   $internal = [string]$m.InternalName
@@ -189,8 +215,8 @@ function New-Entry($m,[string]$repo,[string]$tag){
     Name                = $name
     InternalName        = [string]$m.InternalName
     AssemblyVersion     = [string]$m.AssemblyVersion
-    Description         = [string]$m.Description
-    Punchline           = [string]$m.Punchline
+    Description         = $text.Description
+    Punchline           = $text.Punchline
     ApplicableVersion   = 'any'
     RepoUrl             = "https://github.com/$Account/$repo"
     DalamudApiLevel     = $ApiLevel
@@ -479,10 +505,10 @@ foreach ($p in $Table) {
   $tag = "v$ver-$ApiSuffix"
   if ($DryRun) {
     # in dry-run, include the plugins we are processing this run (releases may not exist yet)
-    if (($All) -or ($selected | Where-Object { $_.Stage -eq $p.Stage })) { $entries += (New-Entry $man.Data $repo $tag) }
+    if (($All) -or ($selected | Where-Object { $_.Stage -eq $p.Stage })) { $entries += (New-Entry $man.Data $repo $tag $p.Src) }
   } else {
     $rel = Gh release view $tag --repo "$Account/$repo" --json tagName
-    if ($rel.Ok) { $entries += (New-Entry $man.Data $repo $tag) }
+    if ($rel.Ok) { $entries += (New-Entry $man.Data $repo $tag $p.Src) }
     else { $missingRelease += [pscustomobject]@{ Internal=[string]$man.Data.InternalName; Repo=$repo; Tag=$tag } }
   }
 }

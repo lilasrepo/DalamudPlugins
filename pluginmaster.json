@@ -4,8 +4,8 @@
   "Name": "AntiAfkKick [TC api13]",
   "InternalName": "AntiAfkKick-Dalamud",
   "AssemblyVersion": "2.1.0.1100",
-  "Description": "A Dalamud plugin for preventing being auto-kicked from FFXIV due to inactivity. Install and forget, no config needed.",
-  "Punchline": "A Dalamud plugin for preventing being auto-kicked from FFXIV due to inactivity. Install and forget, no config needed.",
+  "Description": "避免因長時間未操作而被踢出遊戲。安裝後即可使用，不需要設定。\n\nA Dalamud plugin for preventing being auto-kicked from FFXIV due to inactivity. Install and forget, no config needed.",
+  "Punchline": "避免因長時間未操作而被踢出遊戲。安裝後即可使用，不需要設定。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/AntiAfkKick",
   "DalamudApiLevel": 13,
@@ -16,15 +16,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.1100-TC13/AntiAfkKick-Dalamud.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.1100-TC13/AntiAfkKick-Dalamud.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.1100-TC13/AntiAfkKick-Dalamud.zip",
-  "LastUpdate": 1798172075
+  "LastUpdate": 1798172894
 },
 {
   "Author": "Taurenkey (Puni.sh)",
   "Name": "Artisan [TC api13]",
   "InternalName": "Artisan",
   "AssemblyVersion": "5.0.3.3",
-  "Description": "The all-in-one crafting plugin.",
-  "Punchline": "A 'simple' crafting plugin.",
+  "Description": "功能齊全的製作 plugin。\n\nThe all-in-one crafting plugin.",
+  "Punchline": "「簡單」的製作 plugin。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Artisan",
   "DalamudApiLevel": 13,
@@ -35,15 +35,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.3.3-TC13/Artisan.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.3.3-TC13/Artisan.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.3.3-TC13/Artisan.zip",
-  "LastUpdate": 1798172076
+  "LastUpdate": 1798172894
 },
 {
   "Author": "Herculezz, erdelf",
   "Name": "AutoDuty [TC api13]",
   "InternalName": "AutoDuty",
   "AssemblyVersion": "0.0.0.40902",
-  "Description": "A plugin to run dungeons for you with Trust, Duty Support, Squadrons, Variants, and Regular, Requires BossMod, vnavmesh and a Rotation Plugin (Wrath Combo, BossMod AutoRotation, or RotationSolverReborn)",
-  "Punchline": "AutoDuty",
+  "Description": "自動完成副本，支援親信戰友、任務輔助、冒險者分隊、多變迷宮與一般副本。需要 BossMod、vnavmesh，以及一個自動循環 plugin（Wrath Combo、BossMod 自動循環或 RotationSolverReborn）。\n\nA plugin to run dungeons for you with Trust, Duty Support, Squadrons, Variants, and Regular, Requires BossMod, vnavmesh and a Rotation Plugin (Wrath Combo, BossMod AutoRotation, or RotationSolverReborn)",
+  "Punchline": "自動完成副本",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/AutoDuty",
   "DalamudApiLevel": 13,
@@ -54,15 +54,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.40902-TC13/AutoDuty.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.40902-TC13/AutoDuty.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.40902-TC13/AutoDuty.zip",
-  "LastUpdate": 1798172076
+  "LastUpdate": 1798172895
 },
 {
   "Author": "Det",
   "Name": "AutoHook [TC api13]",
   "InternalName": "AutoHook",
   "AssemblyVersion": "5.0.0.5110",
-  "Description": "It hooks the fish for you, can you believe it?",
-  "Punchline": "Makes fishing less (or more) boring",
+  "Description": "自動幫你提鉤，很難相信吧？\n\nIt hooks the fish for you, can you believe it?",
+  "Punchline": "讓釣魚變得比較不無聊（也可能更無聊）",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/AutoHook",
   "DalamudApiLevel": 13,
@@ -74,15 +74,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5110-TC13/AutoHook.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5110-TC13/AutoHook.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AutoHook/releases/download/v5.0.0.5110-TC13/AutoHook.zip",
-  "LastUpdate": 1798172077
+  "LastUpdate": 1798172895
 },
 {
   "Author": "NightmareXIV, kawaii",
   "Name": "AutoRetainer [TC api13]",
   "InternalName": "AutoRetainer",
   "AssemblyVersion": "4.6.2.3003",
-  "Description": "Collect and assign ventures to your retainers from the comfort of your bed.",
-  "Punchline": "Collect and assign ventures to your retainers from the comfort of your bed.",
+  "Description": "躺在床上就能派遣僱員探險並收取成果。\n\nCollect and assign ventures to your retainers from the comfort of your bed.",
+  "Punchline": "躺在床上就能派遣僱員探險並收取成果。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/AutoRetainer",
   "DalamudApiLevel": 13,
@@ -93,15 +93,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3003-TC13/AutoRetainer.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3003-TC13/AutoRetainer.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3003-TC13/AutoRetainer.zip",
-  "LastUpdate": 1798172077
+  "LastUpdate": 1798172896
 },
 {
   "Author": "KangasZ",
   "Name": "SkipCutscene [TC api13]",
   "InternalName": "SkipCutscene",
   "AssemblyVersion": "3.0.1.500",
-  "Description": "A plugin which could help you skip cutscene from Duty Roulette: Main Scenario.",
-  "Punchline": "Help you skip cutscene from Duty Roulette: Main Scenario.",
+  "Description": "協助你跳過隨機任務「主線任務」中的過場動畫。\n\nA plugin which could help you skip cutscene from Duty Roulette: Main Scenario.",
+  "Punchline": "跳過隨機任務「主線任務」的過場動畫。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/SkipCutscene",
   "DalamudApiLevel": 13,
@@ -112,15 +112,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.500-TC13/SkipCutscene.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.500-TC13/SkipCutscene.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.500-TC13/SkipCutscene.zip",
-  "LastUpdate": 1798172078
+  "LastUpdate": 1798172896
 },
 {
   "Author": "veyn",
   "Name": "Boss Mod [TC api13]",
   "InternalName": "BossMod",
   "AssemblyVersion": "7.5.8.2904",
-  "Description": "A bunch of utilities to simplify bosses.",
-  "Punchline": "Don't fail at raid mechanics anymore",
+  "Description": "讓首領戰更輕鬆的各種工具。\n\nA bunch of utilities to simplify bosses.",
+  "Punchline": "不再因為副本機制失誤",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/ffxiv_bossmod",
   "DalamudApiLevel": 13,
@@ -131,15 +131,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.8.2904-TC13/BossMod.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.8.2904-TC13/BossMod.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.8.2904-TC13/BossMod.zip",
-  "LastUpdate": 1798172078
+  "LastUpdate": 1798172897
 },
 {
   "Author": "veyn",
   "Name": "vnavmesh [TC api13]",
   "InternalName": "vnavmesh",
   "AssemblyVersion": "1.2.3.1502",
-  "Description": "Utility to automatically move the character around in the world, skilfully avoiding any obstacles.",
-  "Punchline": "Move around!",
+  "Description": "自動移動角色的工具，能巧妙避開各種障礙物。\n\nUtility to automatically move the character around in the world, skilfully avoiding any obstacles.",
+  "Punchline": "四處移動！",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/ffxiv_navmesh",
   "DalamudApiLevel": 13,
@@ -150,15 +150,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1502-TC13/vnavmesh.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1502-TC13/vnavmesh.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1502-TC13/vnavmesh.zip",
-  "LastUpdate": 1798172079
+  "LastUpdate": 1798172897
 },
 {
   "Author": "croizat",
   "Name": "CBT [TC api13]",
   "InternalName": "Automaton",
   "AssemblyVersion": "69.24201",
-  "Description": "Tweaks that are sometimes simple, sometimes not.",
-  "Punchline": "Yet another tweaks collection plugin.",
+  "Description": "各種小調整，有些簡單，有些不簡單。\n\nTweaks that are sometimes simple, sometimes not.",
+  "Punchline": "又一個小功能合集。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/ffxiv-bundleoftweaks",
   "DalamudApiLevel": 13,
@@ -169,15 +169,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.24201-TC13/Automaton.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.24201-TC13/Automaton.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.24201-TC13/Automaton.zip",
-  "LastUpdate": 1798172079
+  "LastUpdate": 1798172898
 },
 {
   "Author": "Kouzukii",
   "Name": "Price Insight [TC api13]",
   "InternalName": "PriceInsight",
   "AssemblyVersion": "2.11.5.4",
-  "Description": "Whenever you mouseover an item, it will show you the NQ/HQ marketboard prices at the bottom as well as the most recent purchase.\nPrices are retrieved from Universalis.app and cached for 90 minutes.\nTo refresh a price you can tap Alt while hovering over an item.\n",
-  "Punchline": "See item marketboard prices on hover!",
+  "Description": "滑鼠移到物品上時，會在底部顯示 NQ/HQ 的市場佈告板價格與最近一次成交紀錄。\n價格來自 Universalis.app，並快取 90 分鐘。\n要更新價格，請在滑鼠停留於物品上時按一下 Alt。\n\nWhenever you mouseover an item, it will show you the NQ/HQ marketboard prices at the bottom as well as the most recent purchase.\nPrices are retrieved from Universalis.app and cached for 90 minutes.\nTo refresh a price you can tap Alt while hovering over an item.",
+  "Punchline": "滑鼠移到物品上就能看到市場價格！",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/ffxiv-priceinsight",
   "DalamudApiLevel": 13,
@@ -190,15 +190,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.4-TC13/PriceInsight.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.4-TC13/PriceInsight.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.4-TC13/PriceInsight.zip",
-  "LastUpdate": 1798172079
+  "LastUpdate": 1798172898
 },
 {
   "Author": "The Combat Reborn Team",
   "Name": "GatherBuddy Reborn [TC api13]",
   "InternalName": "GatherBuddyReborn",
   "AssemblyVersion": "7.5.8.3101",
-  "Description": "Adds commands that find gathering nodes, fish and their locations by item name, and a UI that tracks special uptimes and weather. It can also gather the items on your lists automatically when those conditions are met. Automated gathering requires NavReborn or vnavmesh.",
-  "Punchline": "Simplify Gathering and Fishing to the extreme.",
+  "Description": "提供依物品名稱尋找採集點、魚類及其位置的指令，並以介面追蹤特殊出現時間與天氣。條件符合時，也能自動採集清單中的物品。自動採集需要 NavReborn 或 vnavmesh。\n\nAdds commands that find gathering nodes, fish and their locations by item name, and a UI that tracks special uptimes and weather. It can also gather the items on your lists automatically when those conditions are met. Automated gathering requires NavReborn or vnavmesh.",
+  "Punchline": "把採集與釣魚簡化到極致。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/GatherBuddyReborn",
   "DalamudApiLevel": 13,
@@ -216,15 +216,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.8.3101-TC13/GatherBuddyReborn.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.8.3101-TC13/GatherBuddyReborn.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.8.3101-TC13/GatherBuddyReborn.zip",
-  "LastUpdate": 1798172080
+  "LastUpdate": 1798172899
 },
 {
   "Author": "Liza Carvelli",
   "Name": "Gearsetter [TC api13]",
   "InternalName": "Gearsetter",
   "AssemblyVersion": "4.301",
-  "Description": "Browse through all gear pieces available for each class/job and show possible upgrades",
-  "Punchline": "Find gear upgrades",
+  "Description": "瀏覽各職業可用的所有裝備，並顯示可升級的選項。\n\nBrowse through all gear pieces available for each class/job and show possible upgrades",
+  "Punchline": "尋找可升級的裝備",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Gearsetter",
   "DalamudApiLevel": 13,
@@ -236,15 +236,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.301-TC13/Gearsetter.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.301-TC13/Gearsetter.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.301-TC13/Gearsetter.zip",
-  "LastUpdate": 1798172080
+  "LastUpdate": 1798172899
 },
 {
   "Author": "Ice",
   "Name": "Ice's Cosmic Exploration [TC api13]",
   "InternalName": "ICE",
   "AssemblyVersion": "1.0.0.703",
-  "Description": "A little helper to go gather your heart out.",
-  "Punchline": "The gathering companion that we all needed.",
+  "Description": "協助你盡情採集的小幫手。\n\nA little helper to go gather your heart out.",
+  "Punchline": "我們都需要的採集夥伴。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Ices-Cosmic-Exploration",
   "DalamudApiLevel": 13,
@@ -255,15 +255,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.703-TC13/ICE.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.703-TC13/ICE.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.703-TC13/ICE.zip",
-  "LastUpdate": 1798172081
+  "LastUpdate": 1798172900
 },
 {
   "Author": "NightmareXIV",
   "Name": "Lifestream [TC api13]",
   "InternalName": "Lifestream",
   "AssemblyVersion": "2.6.0.1306",
-  "Description": "- One click to teleport to any world or aethernet destination\n- Click on aetheryte shards inside zone map to teleport to them",
-  "Punchline": "A plugin to speed up Aethernet travel and World changing.",
+  "Description": "- 一鍵傳送到任何伺服器或都市傳送網目的地\n- 在區域地圖上點擊都市傳送網水晶即可傳送\n\n- One click to teleport to any world or aethernet destination\n- Click on aetheryte shards inside zone map to teleport to them",
+  "Punchline": "加快都市傳送網移動與跨界傳送。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Lifestream",
   "DalamudApiLevel": 13,
@@ -274,15 +274,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1306-TC13/Lifestream.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1306-TC13/Lifestream.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1306-TC13/Lifestream.zip",
-  "LastUpdate": 1798172081
+  "LastUpdate": 1798172900
 },
 {
   "Author": "UnknownX",
   "Name": "NoClippy [TC api13]",
   "InternalName": "NoClippy",
   "AssemblyVersion": "0.5.0.2402",
-  "Description": "Reduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
-  "Punchline": "Reduces the effects of lag on certain aspects of the game, and can show GCD clips",
+  "Description": "降低延遲對部分遊戲機制的影響，例如插入能力技與狀態效果。可取代 XivAlexander，也可與其併用。\n\nReduces the effects of lag on certain aspects of the game, such as weaving and statuses. Usable as an alternative, or in addition, to XivAlexander.",
+  "Punchline": "降低延遲對部分遊戲機制的影響，並可顯示 GCD 卡住的情況",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/NoClippy",
   "DalamudApiLevel": 13,
@@ -293,15 +293,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.2402-TC13/NoClippy.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.2402-TC13/NoClippy.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.2402-TC13/NoClippy.zip",
-  "LastUpdate": 1798172082
+  "LastUpdate": 1798172900
 },
 {
   "Author": "NightmareXIV",
   "Name": "NotificationMaster [TC api13]",
   "InternalName": "NotificationMaster",
   "AssemblyVersion": "2.1.1.1703",
-  "Description": "Notifies you about various events while your game is minimized.",
-  "Punchline": "Currently supports notifications: chat messages, approaching map flag, duty found, ending of cutscenes, gp restoration, error during logging in, mob has been pulled.",
+  "Description": "遊戲最小化時，通知你各種事件。\n\nNotifies you about various events while your game is minimized.",
+  "Punchline": "目前支援的通知：聊天訊息、接近地圖標記、副本配對成功、過場動畫結束、採集力恢復、登入錯誤、怪物被拉走。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/NotificationMaster",
   "DalamudApiLevel": 13,
@@ -312,15 +312,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1703-TC13/NotificationMaster.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1703-TC13/NotificationMaster.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1703-TC13/NotificationMaster.zip",
-  "LastUpdate": 1798172082
+  "LastUpdate": 1798172901
 },
 {
   "Author": "kawaii, NightmareXIV, Wah",
   "Name": "Orbwalker [TC api13]",
   "InternalName": "Orbwalker",
   "AssemblyVersion": "1.0.1.1102",
-  "Description": "Locks player movement while casting and allows for maximum caster uptime during the course of a fight.",
-  "Punchline": "S P A C E G L I D I N G",
+  "Description": "詠唱時鎖定角色移動，讓施法職業在戰鬥中保持最高的輸出時間。\n\nLocks player movement while casting and allows for maximum caster uptime during the course of a fight.",
+  "Punchline": "滑 步 施 法",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Orbwalker",
   "DalamudApiLevel": 13,
@@ -331,15 +331,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1102-TC13/Orbwalker.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1102-TC13/Orbwalker.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1102-TC13/Orbwalker.zip",
-  "LastUpdate": 1798172083
+  "LastUpdate": 1798172901
 },
 {
   "Author": "Liza Carvelli (Puni.sh)",
   "Name": "Palace Pal [TC api13]",
   "InternalName": "PalacePal",
   "AssemblyVersion": "4.15.0.4",
-  "Description": "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.",
-  "Punchline": "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.",
+  "Description": "顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。\n\n需要 Splatoon 才能在畫面上顯示標記。\n\nShows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.",
+  "Punchline": "顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/PalacePal",
   "DalamudApiLevel": 13,
@@ -353,15 +353,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.4-TC13/PalacePal.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.4-TC13/PalacePal.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.4-TC13/PalacePal.zip",
-  "LastUpdate": 1798172083
+  "LastUpdate": 1798172902
 },
 {
   "Author": "Taurenkey (Puni.sh)",
   "Name": "Pandora's Box [TC api13]",
   "InternalName": "PandorasBox",
   "AssemblyVersion": "1.7.0.1002",
-  "Description": "Pandora's Box is a collection of major QoL tweaks and adjustments.\n\nOpen the box with /pandora",
-  "Punchline": "Do you dare to open Pandora's Box?",
+  "Description": "潘朵拉的盒子收錄了大量提升便利性的調整功能。\n\n輸入 /pandora 開啟\n\nPandora's Box is a collection of major QoL tweaks and adjustments.\n\nOpen the box with /pandora",
+  "Punchline": "你敢打開潘朵拉的盒子嗎？",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/PandorasBox",
   "DalamudApiLevel": 13,
@@ -373,15 +373,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.1002-TC13/PandorasBox.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.1002-TC13/PandorasBox.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.1002-TC13/PandorasBox.zip",
-  "LastUpdate": 1798172084
+  "LastUpdate": 1798172903
 },
 {
   "Author": "liza, qstxiv, & various contributors",
   "Name": "Questionable [TC api13]",
   "InternalName": "Questionable",
   "AssemblyVersion": "15.756.3.6503",
-  "Description": "A tiny little quest helper plugin, which does quests for you automatically where possible. Uses navmesh to automatically walk to all quest waypoints, and tries to automatically complete all steps along the way (excluding dungeons, single player duties and combat).\n\nNot all quests are supported, check the discord or git repository for an up-to-date list.\n\nRequired Plugins: vnavmesh, TextAdvance, Lifestream",
-  "Punchline": "A tiny quest helper plugin.",
+  "Description": "小小的任務助手，會盡可能自動完成任務。使用 navmesh 自動走到所有任務地點，並嘗試自動完成過程中的每個步驟（不含副本、單人任務與戰鬥）。\n\n並非支援所有任務，最新清單請見 Discord 或 git 儲存庫。\n\n必要 plugin：vnavmesh、TextAdvance、Lifestream\n\nA tiny little quest helper plugin, which does quests for you automatically where possible. Uses navmesh to automatically walk to all quest waypoints, and tries to automatically complete all steps along the way (excluding dungeons, single player duties and combat).\n\nNot all quests are supported, check the discord or git repository for an up-to-date list.\n\nRequired Plugins: vnavmesh, TextAdvance, Lifestream",
+  "Punchline": "小小的任務助手。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Questionable",
   "DalamudApiLevel": 13,
@@ -393,15 +393,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Questionable/releases/download/v15.756.3.6503-TC13/Questionable.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Questionable/releases/download/v15.756.3.6503-TC13/Questionable.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Questionable/releases/download/v15.756.3.6503-TC13/Questionable.zip",
-  "LastUpdate": 1798172084
+  "LastUpdate": 1798172903
 },
 {
   "Author": "Taurenkey, Kagekazu",
   "Name": "Saucy [TC api13]",
   "InternalName": "Saucy",
   "AssemblyVersion": "2.1.1.1404",
-  "Description": "Automates certain Gold Saucer mini-games.",
-  "Punchline": "When working for MGP is too much effort.",
+  "Description": "自動進行部分金碟遊樂園小遊戲。\n\nAutomates certain Gold Saucer mini-games.",
+  "Punchline": "當你懶得自己賺金碟幣的時候。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Saucy",
   "DalamudApiLevel": 13,
@@ -414,15 +414,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Saucy/releases/download/v2.1.1.1404-TC13/Saucy.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Saucy/releases/download/v2.1.1.1404-TC13/Saucy.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Saucy/releases/download/v2.1.1.1404-TC13/Saucy.zip",
-  "LastUpdate": 1798172084
+  "LastUpdate": 1798172904
 },
 {
   "Author": "daemitus, croizat",
   "Name": "Something Need Doing [TC api13]",
   "InternalName": "SomethingNeedDoing",
   "AssemblyVersion": "15.706",
-  "Description": "Now for more than crafting!",
-  "Punchline": "Work work.",
+  "Description": "現在不只能用來製作了！\n\nNow for more than crafting!",
+  "Punchline": "工作，工作。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/SomethingNeedDoing",
   "DalamudApiLevel": 13,
@@ -437,15 +437,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.706-TC13/SomethingNeedDoing.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.706-TC13/SomethingNeedDoing.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.706-TC13/SomethingNeedDoing.zip",
-  "LastUpdate": 1798172085
+  "LastUpdate": 1798172904
 },
 {
   "Author": "NightmareXIV",
   "Name": "Splatoon [TC api13]",
   "InternalName": "Splatoon",
   "AssemblyVersion": "3.9.2.3406",
-  "Description": "Splatoon is a powerful accessibility tool. It revolutionizes gameplay with its custom waymark system, offering the ability to create unlimited grouped waymarks, labels, and actor indicators with exacting pixel precision. This feature empowers players by making crucial objects and events more visually discernible, thereby facilitating quicker reactions. However, it's important to note that the plugin does not come pre-loaded with presets. Players have the freedom to craft their own or import existing ones, offering a personalized touch to their gaming experience.",
-  "Punchline": "Redefining FFXIV navigation with unlimited, precise waymarks.",
+  "Description": "Splatoon 是功能強大的輔助工具。它的自訂標記系統可以建立數量不限的標記群組、文字標籤與角色指示，位置精準到像素，讓重要的物件與事件更容易看清楚，幫助你更快反應。請注意，本 plugin 不附帶任何預設標記，你可以自行製作，或匯入現有的標記。\n\nSplatoon is a powerful accessibility tool. It revolutionizes gameplay with its custom waymark system, offering the ability to create unlimited grouped waymarks, labels, and actor indicators with exacting pixel precision. This feature empowers players by making crucial objects and events more visually discernible, thereby facilitating quicker reactions. However, it's important to note that the plugin does not come pre-loaded with presets. Players have the freedom to craft their own or import existing ones, offering a personalized touch to their gaming experience.",
+  "Punchline": "數量不限、位置精準的標記，重新定義 FFXIV 的導引方式。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Splatoon",
   "DalamudApiLevel": 13,
@@ -457,15 +457,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3406-TC13/Splatoon.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3406-TC13/Splatoon.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3406-TC13/Splatoon.zip",
-  "LastUpdate": 1798172085
+  "LastUpdate": 1798172904
 },
 {
   "Author": "NightmareXIV",
   "Name": "Stylist [TC api13]",
   "InternalName": "Stylist",
   "AssemblyVersion": "1.0.0.1500",
-  "Description": "Gear manager that will watch your gearset for possible upgrades and upgrade them via single command.",
-  "Punchline": "Gear manager",
+  "Description": "裝備管理工具，會檢查你的套裝有沒有可升級的裝備，並以一個指令完成升級。\n\nGear manager that will watch your gearset for possible upgrades and upgrade them via single command.",
+  "Punchline": "裝備管理工具",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Stylist",
   "DalamudApiLevel": 13,
@@ -476,7 +476,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Stylist/releases/download/v1.0.0.1500-TC13/Stylist.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Stylist/releases/download/v1.0.0.1500-TC13/Stylist.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Stylist/releases/download/v1.0.0.1500-TC13/Stylist.zip",
-  "LastUpdate": 1798172086
+  "LastUpdate": 1798172905
 },
 {
   "Author": "NightmareXIV",
@@ -484,7 +484,7 @@
   "InternalName": "TextAdvance",
   "AssemblyVersion": "3.3.0.102",
   "Description": "",
-  "Punchline": "Quest speedrunning assistance tool. Automatically skips subtitle boxes and confirms cutscene skipping",
+  "Punchline": "加快任務進度的輔助工具。自動跳過對話字幕，並確認跳過過場動畫",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/TextAdvance",
   "DalamudApiLevel": 13,
@@ -495,15 +495,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.102-TC13/TextAdvance.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.102-TC13/TextAdvance.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.102-TC13/TextAdvance.zip",
-  "LastUpdate": 1798172086
+  "LastUpdate": 1798172905
 },
 {
   "Author": "Team Wrath",
   "Name": "Wrath Combo [TC api13]",
   "InternalName": "WrathCombo",
   "AssemblyVersion": "1.0.4.2902",
-  "Description": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
-  "Punchline": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
+  "Description": "把連擊與不會同時使用的技能整合到一個按鍵，而且不只如此。\n\nCondenses combos and mutually exclusive abilities onto a single button - and then some.",
+  "Punchline": "把連擊與不會同時使用的技能整合到一個按鍵，而且不只如此。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/WrathCombo",
   "DalamudApiLevel": 13,
@@ -521,15 +521,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2902-TC13/WrathCombo.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2902-TC13/WrathCombo.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2902-TC13/WrathCombo.zip",
-  "LastUpdate": 1798172087
+  "LastUpdate": 1798172906
 },
 {
   "Author": "daemitus, croizat",
   "Name": "YesAlready [TC api13]",
   "InternalName": "YesAlready",
   "AssemblyVersion": "1.15.4.8",
-  "Description": "Tired of clicking yes in Praetorium? Can't stand using keys in dungeons? Well do I have the plugin for you! Yes Already is specifically designed to click all the annoying dialogs you've grown accustomed facerolling. Just enter the dialog text, and you'll never see it again! Also works with /regex/ and has several built-in modules for dialogs that aren't quite yes/no prompts but act like it (like desynth).",
-  "Punchline": "Clicks Yes in various dialogs you've specified.",
+  "Description": "厭倦在主線副本裡一直點「是」？受不了在副本裡用鑰匙還要確認？這個 plugin 就是為你準備的！Yes Already 會自動點掉那些你早已習慣直接按過去的煩人對話框。只要輸入對話框的文字，就不會再看到它！也支援 /regex/，並內建多個模組，處理不是「是／否」但性質類似的提示（例如分解）。\n\nTired of clicking yes in Praetorium? Can't stand using keys in dungeons? Well do I have the plugin for you! Yes Already is specifically designed to click all the annoying dialogs you've grown accustomed facerolling. Just enter the dialog text, and you'll never see it again! Also works with /regex/ and has several built-in modules for dialogs that aren't quite yes/no prompts but act like it (like desynth).",
+  "Punchline": "在你指定的各種對話框中自動點「是」。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/YesAlready",
   "DalamudApiLevel": 13,
@@ -541,6 +541,6 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.4.8-TC13/YesAlready.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.4.8-TC13/YesAlready.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.4.8-TC13/YesAlready.zip",
-  "LastUpdate": 1798172087
+  "LastUpdate": 1798172906
 }
 ]
