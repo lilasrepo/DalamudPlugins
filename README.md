@@ -1,6 +1,6 @@
 # lilas 的繁中服 Dalamud 插件
 
-把國際版的 Dalamud 插件移植到**繁體中文版 FFXIV**，目前共 27 個。功能以原作者的版本為準，介面大多已翻譯成繁體中文。
+把國際版的 Dalamud 插件移植到**繁體中文版 FFXIV**，目前共 28 個。功能以原作者的版本為準，介面大多已翻譯成繁體中文。
 
 適用環境：繁中服 7.20、Dalamud API 13。
 
@@ -24,7 +24,7 @@
 | 目的 | 要安裝的插件 |
 |---|---|
 | 自動跑副本 | [AutoDuty](#autoduty)、[Boss Mod](#boss-mod)、[vnavmesh](#vnavmesh)、[Wrath Combo](#wrath-combo) |
-| 自動解任務 | [Questionable](#questionable)、[vnavmesh](#vnavmesh)、[TextAdvance](#textadvance)、[Lifestream](#lifestream) |
+| 自動解任務 | [Questionable](#questionable)、[MappingTheRealm](#mappingtherealm)、[TextAdvance](#textadvance)、[Lifestream](#lifestream) |
 | 自動採集 | [GatherBuddy Reborn](#gatherbuddy-reborn)、[vnavmesh](#vnavmesh) |
 | 自動製作 | [Artisan](#artisan) |
 | 宇宙探索 | [Ice's Cosmic Exploration](#ices-cosmic-exploration)、[Artisan](#artisan)、[AutoHook](#autohook)、[vnavmesh](#vnavmesh) |
@@ -50,6 +50,7 @@
 | 插件 | 用途 | 主要指令 |
 |---|---|---|
 | [Questionable](#questionable) | 自動解任務：走到任務點並完成步驟 | `/qst` |
+| [MappingTheRealm](#mappingtherealm) | 規劃路線並自動移動，Questionable 需要它 | `/mtr` |
 | [TextAdvance](#textadvance) | 自動推進對話、接交任務、跳過過場動畫 | `/at` |
 | [SkipCutscene](#skipcutscene) | 跳過隨機任務「主線任務」的過場動畫 | `/sc` |
 | [vnavmesh](#vnavmesh) | 自動尋路並避開障礙，許多自動化插件都需要它 | `/vnav` |
@@ -148,9 +149,18 @@
 盡可能自動完成任務：自動走到任務地點，並完成過程中的步驟。並不是每個任務都支援。
 
 - **開始使用**：先裝好需要搭配的插件，再輸入 `/qst` 開啟視窗並按下開始。
-- **需要搭配**：[vnavmesh](#vnavmesh)（自動移動）；[TextAdvance](#textadvance)（自動推進對話與接交任務）；[Lifestream](#lifestream)（傳送）
+- **需要搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，取代以前的 vnavmesh）；[TextAdvance](#textadvance)（自動推進對話與接交任務）；[Lifestream](#lifestream)（傳送）
 - **可以搭配**：[Boss Mod](#boss-mod)（任務中的戰鬥，也可以改用 Wrath Combo）；[AutoDuty](#autoduty)（任務需要的副本）；[Artisan](#artisan)（需要製作的任務）；[AutoHook](#autohook)（需要釣魚的任務）；[CBT](#cbt)（自動完成狙擊任務）；[Pandora's Box](#pandoras-box)（自動完成副本中的即時反應動作）
 - **連結**：[說明與指令](https://github.com/lilasrepo/Questionable#readme)｜[下載](https://github.com/lilasrepo/Questionable/releases/latest)｜[原始 repo](https://github.com/PunishXIV/Questionable)｜作者：liza、qstxiv 與眾多貢獻者
+
+### MappingTheRealm
+
+規劃路線並自動移動角色，支援步行、飛行，以及前往其他區域。Questionable 用它來移動。
+
+- **開始使用**：安裝後依畫面完成首次設定，之後輸入 `/mtr` 開啟視窗。第一次進入某個區域時要先建立導航資料，請稍等一下。
+- **注意**：AutoDuty、GatherBuddyReborn 等其他插件仍然需要 vnavmesh，兩個可以同時安裝。
+- **繁中版差異**：跨界傳送、未探索地圖區域和宇宙探索的傳送網等功能無法使用。
+- **連結**：[說明與指令](https://github.com/lilasrepo/MappingTheRealm#readme)｜[下載](https://github.com/lilasrepo/MappingTheRealm/releases/latest)｜[原始 repo](https://github.com/PunishXIV/MappingTheRealm)｜作者：Knightmore
 
 ### TextAdvance
 
@@ -169,7 +179,7 @@
 
 ### vnavmesh
 
-自動移動角色並避開障礙物。多數人安裝它，是因為 AutoDuty、Questionable 等插件需要它來尋路。
+自動移動角色並避開障礙物。多數人安裝它，是因為 AutoDuty、GatherBuddyReborn 等插件需要它來尋路。
 
 - **開始使用**：安裝後不需要設定，其他插件會自動使用它。第一次進入某個區域時要先建立導航資料，請稍等一下。
 - **連結**：[說明與指令](https://github.com/lilasrepo/ffxiv_navmesh#readme)｜[下載](https://github.com/lilasrepo/ffxiv_navmesh/releases/latest)｜[原始 repo](https://github.com/awgil/ffxiv_navmesh)｜作者：veyn

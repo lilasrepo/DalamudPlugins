@@ -89,6 +89,8 @@ $Table = @(
   # (56bee42 the same day moved the TFM to net10). InternalName is "ICE", not the repo name.
   @{ Src='Ices-Cosmic-Exploration'; Stage='ICE';             Up='LeontopodiumNivale14/Ices-Cosmic-Exploration' }
   @{ Src='Lifestream';           Stage='Lifestream';         Up='NightmareXIV/Lifestream' }
+  # Added 2026-12-26. Questionable needs it. Upstream is a SHA-256 git repository.
+  @{ Src='MappingTheRealm';      Stage='MappingTheRealm';    Up='PunishXIV/MappingTheRealm' }
   @{ Src='NoClippy';             Stage='NoClippy';           Up='UnknownX7/NoClippy' }
   @{ Src='NotificationMaster';   Stage='NotificationMaster'; Up='NightmareXIV/NotificationMaster' }
   @{ Src='Orbwalker';            Stage='Orbwalker';          Up='PunishXIV/Orbwalker' }
