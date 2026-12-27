@@ -158,7 +158,7 @@
 規劃路線並自動移動角色，支援步行、飛行，以及前往其他區域。Questionable 用它來移動。
 
 - **開始使用**：安裝後依畫面完成首次設定，之後輸入 `/mtr` 開啟視窗。第一次進入某個區域時要先建立導航資料，請稍等一下。
-- **注意**：AutoDuty、GatherBuddyReborn 等其他插件仍然需要 vnavmesh，兩個可以同時安裝。
+- **注意**：AutoDuty、Ice's Cosmic Exploration 等其他插件仍然需要 vnavmesh，兩個可以同時安裝。
 - **繁中版差異**：跨界傳送、未探索地圖區域和宇宙探索的傳送網等功能無法使用。
 - **連結**：[說明與指令](https://github.com/lilasrepo/MappingTheRealm#readme)｜[下載](https://github.com/lilasrepo/MappingTheRealm/releases/latest)｜[原始 repo](https://github.com/PunishXIV/MappingTheRealm)｜作者：Knightmore
 
@@ -179,7 +179,7 @@
 
 ### vnavmesh
 
-自動移動角色並避開障礙物。多數人安裝它，是因為 AutoDuty、GatherBuddyReborn 等插件需要它來尋路。
+自動移動角色並避開障礙物。多數人安裝它，是因為 AutoDuty、Ice's Cosmic Exploration 等插件需要它來尋路。
 
 - **開始使用**：安裝後不需要設定，其他插件會自動使用它。第一次進入某個區域時要先建立導航資料，請稍等一下。
 - **連結**：[說明與指令](https://github.com/lilasrepo/ffxiv_navmesh#readme)｜[下載](https://github.com/lilasrepo/ffxiv_navmesh/releases/latest)｜[原始 repo](https://github.com/awgil/ffxiv_navmesh)｜作者：veyn
@@ -205,7 +205,7 @@
 依物品名稱尋找採集點與魚類，追蹤出現時間與天氣，也能依清單自動採集。
 
 - **開始使用**：輸入 `/gbr` 開啟視窗。要自動採集時，先建立自動採集清單，再啟用自動採集。
-- **可以搭配**：[vnavmesh](#vnavmesh)（自動採集時必須安裝）
+- **可以搭配**：[MappingTheRealm](#mappingtherealm)（自動採集時的移動，和 vnavmesh 擇一；兩個都安裝時預設用這個）；[vnavmesh](#vnavmesh)（自動採集時的移動，和 MappingTheRealm 擇一）
 - **注意**：不能和原版 GatherBuddy 一起使用，安裝前請先移除原版。
 - **連結**：[說明與指令](https://github.com/lilasrepo/GatherBuddyReborn#readme)｜[下載](https://github.com/lilasrepo/GatherBuddyReborn/releases/latest)｜[原始 repo](https://github.com/FFXIV-CombatReborn/GatherBuddyReborn)｜作者：The Combat Reborn Team（原始 GatherBuddy 作者為 Ottermandias）
 
@@ -290,10 +290,10 @@ Croizat's Bundle of Tweaks，專門自動化各種瑣碎小事的功能合集，
 
 ### Saucy
 
-自動進行部分金碟遊樂園小遊戲，幫你累積金碟幣。
+自動進行金碟遊樂園的遊戲，幫你累積金碟幣。
 
-- **開始使用**：輸入 `/saucy` 開啟視窗，選擇小遊戲並啟用。
-- **可以搭配**：[vnavmesh](#vnavmesh)（「暴風倖存者」自動移動到安全位置）；[Boss Mod](#boss-mod)（「必中一閃快刀斬魔」自動閃避）
+- **開始使用**：輸入 `/saucy` 開啟視窗，選擇遊戲並啟用。
+- **可以搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，取代以前的 vnavmesh）；[Boss Mod](#boss-mod)（「必中一閃快刀斬魔」自動閃避）；[Questionable](#questionable)（解九宮幻卡 NPC 的前置任務）；[AutoRetainer](#autoretainer)（空檔時處理雇員）
 - **連結**：[說明與指令](https://github.com/lilasrepo/Saucy#readme)｜[下載](https://github.com/lilasrepo/Saucy/releases/latest)｜[原始 repo](https://github.com/PunishXIV/Saucy)｜作者：Taurenkey、Kagekazu
 
 ### NotificationMaster
@@ -340,10 +340,6 @@ Croizat's Bundle of Tweaks，專門自動化各種瑣碎小事的功能合集，
 | `15.701` | `15.7` | 只有兩碼的版本也一樣 |
 
 2026-12-23 以前，第一個繁中版的序號從 `00` 開始，之後改為從 `01` 開始。還沒有新內容的插件會保留舊格式，下次更新時才會換成新規則。
-
-### AutoHook 停在 5.1.0.4，沒有更新
-
-AutoHook 的版本號在 2026-09-23 改回和國際版一致，數字變小了，所以 Dalamud 不會自動更新。請移除後重新安裝一次，之後就會正常更新。
 
 ## 問題回報
 
