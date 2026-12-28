@@ -24,8 +24,8 @@
 | 目的 | 要安裝的插件 |
 |---|---|
 | 自動跑副本 | [AutoDuty](#autoduty)、[Boss Mod](#boss-mod)、[vnavmesh](#vnavmesh)、[Wrath Combo](#wrath-combo) |
-| 自動解任務 | [Questionable](#questionable)、[MappingTheRealm](#mappingtherealm)、[TextAdvance](#textadvance)、[Lifestream](#lifestream) |
-| 自動採集 | [GatherBuddy Reborn](#gatherbuddy-reborn)、[vnavmesh](#vnavmesh) |
+| 自動解任務 | [Questionable](#questionable)、[MappingTheRealm](#mappingtherealm)、[TextAdvance](#textadvance)、[Boss Mod](#boss-mod) |
+| 自動採集 | [GatherBuddy Reborn](#gatherbuddy-reborn)、[Gather & Chill](#gather--chill)、[MappingTheRealm](#mappingtherealm) |
 | 自動製作 | [Artisan](#artisan) |
 | 老主顧交易 | [vsatisfy](#vsatisfy)、[vnavmesh](#vnavmesh)、[Artisan](#artisan)、[Gather & Chill](#gather--chill) |
 | 宇宙探索 | [Ice's Cosmic Exploration](#ices-cosmic-exploration)、[Artisan](#artisan)、[AutoHook](#autohook)、[vnavmesh](#vnavmesh) |
@@ -152,8 +152,9 @@
 盡可能自動完成任務：自動走到任務地點，並完成過程中的步驟。並不是每個任務都支援。
 
 - **開始使用**：先裝好需要搭配的插件，再輸入 `/qst` 開啟視窗並按下開始。
-- **需要搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，取代以前的 vnavmesh）；[TextAdvance](#textadvance)（自動推進對話與接交任務）；[Lifestream](#lifestream)（傳送）
-- **可以搭配**：[Boss Mod](#boss-mod)（任務中的戰鬥，也可以改用 Wrath Combo）；[AutoDuty](#autoduty)（任務需要的副本）；[Artisan](#artisan)（需要製作的任務）；[AutoHook](#autohook)（需要釣魚的任務）；[CBT](#cbt)（自動完成狙擊任務）；[Pandora's Box](#pandoras-box)（自動完成副本中的即時反應動作）
+- **需要搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，取代以前的 vnavmesh）；[TextAdvance](#textadvance)（自動推進對話與接交任務）；[Boss Mod](#boss-mod)（戰鬥與首領機制）
+- **可以搭配**：[Wrath Combo](#wrath-combo)（戰鬥時改用它的技能循環）；[AutoDuty](#autoduty)（任務需要的副本）；[Artisan](#artisan)（需要製作的任務）；[Gather & Chill](#gather--chill)（需要採集的任務）；[vsatisfy](#vsatisfy)（老主顧交易）；[Lifestream](#lifestream)（完成後回家、切換角色）；[AutoRetainer](#autoretainer)（多個角色輪流解任務）；[Stylist](#stylist)（自動換上更好的裝備）；[NotificationMaster](#notificationmaster)（在遊戲外顯示通知）
+- **繁中版差異**：釣魚任務和自動購買任務物品需要的插件沒有繁中版，這些步驟要自己完成。
 - **連結**：[說明與指令](https://github.com/lilasrepo/Questionable#readme)｜[下載](https://github.com/lilasrepo/Questionable/releases/latest)｜[原始 repo](https://github.com/PunishXIV/Questionable)｜作者：liza、qstxiv 與眾多貢獻者
 
 ### MappingTheRealm
@@ -214,7 +215,7 @@
 
 ### Gather & Chill
 
-依清單自動前往採集點採集物品，適合採掘師與園藝師。Satisfy 用它來採集老主顧交易的物品。
+依清單自動前往採集點採集物品，適合採掘師與園藝師。Questionable 和 vsatisfy 用它來採集需要的物品。
 
 - **開始使用**：輸入 `/gatherchill` 開啟視窗，把物品加入清單後輸入 `/gatherchill start`。
 - **需要搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，也可以改用 vnavmesh）
