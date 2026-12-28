@@ -1,6 +1,6 @@
 # lilas 的繁中服 Dalamud 插件
 
-把國際版的 Dalamud 插件移植到**繁體中文版 FFXIV**，目前共 28 個。功能以原作者的版本為準，介面大多已翻譯成繁體中文。
+把國際版的 Dalamud 插件移植到**繁體中文版 FFXIV**，目前共 30 個。功能以原作者的版本為準，介面大多已翻譯成繁體中文。
 
 適用環境：繁中服 7.20、Dalamud API 13。
 
@@ -27,6 +27,7 @@
 | 自動解任務 | [Questionable](#questionable)、[MappingTheRealm](#mappingtherealm)、[TextAdvance](#textadvance)、[Lifestream](#lifestream) |
 | 自動採集 | [GatherBuddy Reborn](#gatherbuddy-reborn)、[vnavmesh](#vnavmesh) |
 | 自動製作 | [Artisan](#artisan) |
+| 老主顧交易 | [vsatisfy](#vsatisfy)、[vnavmesh](#vnavmesh)、[Artisan](#artisan)、[Gather & Chill](#gather--chill) |
 | 宇宙探索 | [Ice's Cosmic Exploration](#ices-cosmic-exploration)、[Artisan](#artisan)、[AutoHook](#autohook)、[vnavmesh](#vnavmesh) |
 | 僱員自動化 | [AutoRetainer](#autoretainer) |
 | 深層迷宮看陷阱 | [Palace Pal](#palace-pal)、[Splatoon](#splatoon) |
@@ -62,6 +63,8 @@
 |---|---|---|
 | [Artisan](#artisan) | 自動製作，支援製作清單與半成品 | `/artisan` |
 | [GatherBuddy Reborn](#gatherbuddy-reborn) | 查採集點和魚的位置、時間、天氣，並可自動採集 | `/gbr` |
+| [Gather & Chill](#gather--chill) | 依清單自動採集，適合採掘師與園藝師 | `/gatherchill` |
+| [vsatisfy](#vsatisfy) | 自動完成老主顧交易 | `/vsatisfy` |
 | [AutoHook](#autohook) | 釣魚時自動提鉤，可依魚餌和魚種設定 | `/autohook` |
 | [Ice's Cosmic Exploration](#ices-cosmic-exploration) | 自動循環宇宙探索的任務 | `/ice` |
 | [AutoRetainer](#autoretainer) | 自動收取並重派僱員探險，支援多角色輪流 | `/ays` |
@@ -208,6 +211,27 @@
 - **可以搭配**：[MappingTheRealm](#mappingtherealm)（自動採集時的移動，和 vnavmesh 擇一；兩個都安裝時預設用這個）；[vnavmesh](#vnavmesh)（自動採集時的移動，和 MappingTheRealm 擇一）
 - **注意**：不能和原版 GatherBuddy 一起使用，安裝前請先移除原版。
 - **連結**：[說明與指令](https://github.com/lilasrepo/GatherBuddyReborn#readme)｜[下載](https://github.com/lilasrepo/GatherBuddyReborn/releases/latest)｜[原始 repo](https://github.com/FFXIV-CombatReborn/GatherBuddyReborn)｜作者：The Combat Reborn Team（原始 GatherBuddy 作者為 Ottermandias）
+
+### Gather & Chill
+
+依清單自動前往採集點採集物品，適合採掘師與園藝師。Satisfy 用它來採集老主顧交易的物品。
+
+- **開始使用**：輸入 `/gatherchill` 開啟視窗，把物品加入清單後輸入 `/gatherchill start`。
+- **需要搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，也可以改用 vnavmesh）
+- **可以搭配**：[vnavmesh](#vnavmesh)（沒有 MappingTheRealm 時用來移動）；[Artisan](#artisan)（接收製作清單需要的素材）；[Stylist](#stylist)（練級時自動換裝備）
+- **繁中版差異**：介面目前是英文。
+- **連結**：[說明與指令](https://github.com/lilasrepo/Gather-Chill#readme)｜[下載](https://github.com/lilasrepo/Gather-Chill/releases/latest)｜[原始 repo](https://github.com/LeontopodiumNivale14/Gather-Chill)｜作者：Ice
+
+### vsatisfy
+
+自動完成老主顧交易（Satisfy）：購買素材、製作或採集，再帶你去交貨。
+
+- **開始使用**：輸入 `/vsatisfy` 開啟視窗，選擇要交易的老主顧與方式。
+- **需要搭配**：[vnavmesh](#vnavmesh)（自動移動）
+- **可以搭配**：[Artisan](#artisan)（製作類交貨時需要）；[Gather & Chill](#gather--chill)（採集類交貨時需要）
+- **注意**：釣魚要自己來，可以搭配 AutoHook。
+- **繁中版差異**：介面目前是英文。
+- **連結**：[說明與指令](https://github.com/lilasrepo/ffxiv_satisfy#readme)｜[下載](https://github.com/lilasrepo/ffxiv_satisfy/releases/latest)｜[原始 repo](https://github.com/awgil/ffxiv_satisfy)｜作者：veyn
 
 ### AutoHook
 

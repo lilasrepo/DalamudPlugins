@@ -84,6 +84,9 @@ $Table = @(
   @{ Src='ffxiv-bundleoftweaks'; Stage='Automaton';          Up='Jaksuhn/ffxiv-bundleoftweaks' }
   @{ Src='ffxiv-priceinsight';   Stage='PriceInsight';       Up='Kouzukii/ffxiv-priceinsight' }
   @{ Src='GatherBuddyReborn';    Stage='GatherBuddyReborn';  Up='FFXIV-CombatReborn/GatherBuddyReborn' }
+  @{ Src='Gather-Chill';         Stage='GatherChill';        Up='LeontopodiumNivale14/Gather-Chill' }
+  # Added 2026-12-29. No license file upstream; published with permission.
+  @{ Src='ffxiv_satisfy';        Stage='vsatisfy';           Up='awgil/ffxiv_satisfy' }
   @{ Src='Gearsetter';           Stage='Gearsetter';         Up='VeraNala/Gearsetter' }
   # Added 2026-07-29. Walk-back-pinned at 9c95ac3, the last net9 revision upstream shipped
   # (56bee42 the same day moved the TFM to net10). InternalName is "ICE", not the repo name.
