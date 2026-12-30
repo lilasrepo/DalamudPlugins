@@ -343,7 +343,13 @@ Croizat's Bundle of Tweaks，專門自動化各種瑣碎小事的功能合集，
 
 ### 介面是英文
 
-把 Dalamud 的語言改成「繁體中文」，再重新載入插件。Splatoon、AutoHook、AutoDuty 要在插件自己的設定裡選語言。
+輸入 `/xlsettings`，把 Dalamud 的語言改成「繁體中文」，再重新載入插件。Splatoon、AutoHook、AutoDuty 要在插件自己的設定裡選語言。
+
+### 選了簡體中文，介面卻是繁體
+
+這是刻意的。從沒選過語言的人，Dalamud 會把繁體中文版 Windows 當成簡體中文，以前很多插件因此顯示英文。所以 Dalamud 的語言選「繁體中文」或「简体中文」，插件都會顯示繁體中文。
+
+想用簡體中文的話，Artisan、GatherBuddy Reborn、MappingTheRealm、PandorasBox、Saucy 可以在插件自己的設定裡選。
 
 ### 中文字缺字，或字形像簡體
 
