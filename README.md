@@ -24,7 +24,6 @@
 輸入 `/xlsettings`，把 Dalamud 的語言改成「繁體中文」，再重新載入插件，大多數插件就會顯示繁體中文。
 
 - **要在插件自己的設定裡選語言**：AutoDuty 選「zh-TW」、AutoHook 選「zh-Hant」、Splatoon 選「ChineseTraditional」。
-- **目前只有英文介面**：Gather & Chill、vsatisfy。
 - **選「简体中文」也會顯示繁體中文**：這是刻意的。從沒選過語言的人，Dalamud 會把繁體中文版 Windows 當成簡體中文，以前很多插件因此顯示英文。想用簡體中文的話，Artisan、GatherBuddy Reborn、MappingTheRealm、PandorasBox、Saucy 可以在插件自己的設定裡選。
 
 ## 想做什麼就裝什麼
@@ -228,7 +227,6 @@
 - **開始使用**：輸入 `/gatherchill` 開啟視窗，把物品加入清單後輸入 `/gatherchill start`。
 - **需要搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，也可以改用 vnavmesh）
 - **可以搭配**：[vnavmesh](#vnavmesh)（沒有 MappingTheRealm 時用來移動）；[Artisan](#artisan)（接收製作清單需要的素材）；[Stylist](#stylist)（練級時自動換裝備）
-- **繁中版差異**：介面目前是英文。
 - **連結**：[說明與指令](https://github.com/lilasrepo/Gather-Chill#readme)｜[下載](https://github.com/lilasrepo/Gather-Chill/releases/latest)｜[原始 repo](https://github.com/LeontopodiumNivale14/Gather-Chill)｜作者：Ice
 
 ### vsatisfy
@@ -239,7 +237,6 @@
 - **需要搭配**：[vnavmesh](#vnavmesh)（自動移動）
 - **可以搭配**：[Artisan](#artisan)（製作類交貨時需要）；[Gather & Chill](#gather--chill)（採集類交貨時需要）
 - **注意**：釣魚要自己來，可以搭配 AutoHook。
-- **繁中版差異**：介面目前是英文。
 - **連結**：[說明與指令](https://github.com/lilasrepo/ffxiv_satisfy#readme)｜[下載](https://github.com/lilasrepo/ffxiv_satisfy/releases/latest)｜[原始 repo](https://github.com/awgil/ffxiv_satisfy)｜作者：veyn
 
 ### AutoHook
