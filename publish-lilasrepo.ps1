@@ -98,6 +98,8 @@ $Table = @(
   @{ Src='NotificationMaster';   Stage='NotificationMaster'; Up='NightmareXIV/NotificationMaster' }
   @{ Src='Orbwalker';            Stage='Orbwalker';          Up='PunishXIV/Orbwalker' }
   @{ Src='PalacePal';            Stage='PalacePal';          Up='PunishXIV/PalacePal' }
+  # Added 2027-01-01. Successor of PalacePal.
+  @{ Src='Palantir';             Stage='Palantir';           Up='PunishXIV/Palantir' }
   @{ Src='PandorasBox';          Stage='PandorasBox';        Up='PunishXIV/PandorasBox' }
   @{ Src='Questionable';         Stage='Questionable';       Up='PunishXIV/Questionable' }
   @{ Src='Saucy';                Stage='Saucy';              Up='PunishXIV/Saucy' }

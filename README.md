@@ -1,6 +1,6 @@
 # lilas 的繁中服 Dalamud 插件
 
-把國際版的 Dalamud 插件移植到**繁體中文版 FFXIV**，目前共 30 個。功能以原作者的版本為準，介面大多已翻譯成繁體中文。
+把國際版的 Dalamud 插件移植到**繁體中文版 FFXIV**，目前共 31 個。功能以原作者的版本為準，介面大多已翻譯成繁體中文。
 
 適用環境：繁中服 7.20、Dalamud API 13。
 
@@ -34,10 +34,10 @@
 | 自動解任務 | [Questionable](#questionable)、[MappingTheRealm](#mappingtherealm)、[TextAdvance](#textadvance)、[Boss Mod](#boss-mod) |
 | 自動採集 | [GatherBuddy Reborn](#gatherbuddy-reborn)、[Gather & Chill](#gather--chill)、[MappingTheRealm](#mappingtherealm) |
 | 自動製作 | [Artisan](#artisan) |
-| 老主顧交易 | [vsatisfy](#vsatisfy)、[vnavmesh](#vnavmesh)、[Artisan](#artisan)、[Gather & Chill](#gather--chill) |
+| 老主顧交易 | [Satisfier](#satisfier)、[vnavmesh](#vnavmesh)、[Artisan](#artisan)、[Gather & Chill](#gather--chill) |
 | 宇宙探索 | [Ice's Cosmic Exploration](#ices-cosmic-exploration)、[Artisan](#artisan)、[AutoHook](#autohook)、[vnavmesh](#vnavmesh) |
 | 僱員自動化 | [AutoRetainer](#autoretainer) |
-| 深層迷宮看陷阱 | [Palace Pal](#palace-pal)、[Splatoon](#splatoon) |
+| 深層迷宮看陷阱 | [Palantir](#palantir) |
 
 ## 插件總覽
 
@@ -49,7 +49,8 @@
 | [Wrath Combo](#wrath-combo) | 把連擊和互斥技能整合到一個按鍵，也支援自動循環 | `/wrath` |
 | [AutoDuty](#autoduty) | 自動跑副本：自己尋路、戰鬥、打首領 | `/ad` |
 | [Splatoon](#splatoon) | 在畫面上畫自訂的標記、範圍和文字 | `/splatoon` |
-| [Palace Pal](#palace-pal) | 在深層迷宮顯示陷阱和埋藏寶藏可能的位置 | `/pal` |
+| [Palantir](#palantir) | 在深層迷宮顯示陷阱、寶箱、埋藏的寶藏和敵人索敵範圍 | `/palantir` |
+| [Palace Pal](#palace-pal) | 已停止更新，請改用 Palantir。在深層迷宮顯示陷阱和埋藏寶藏可能的位置 | `/pal` |
 | [Orbwalker](#orbwalker) | 詠唱時鎖住移動，避免中斷施法 | `/orbwalker` |
 | [NoClippy](#noclippy) | 降低延遲對插入能力技的影響 | `/noclippy` |
 
@@ -61,7 +62,7 @@
 | [MappingTheRealm](#mappingtherealm) | 規劃路線並自動移動，Questionable 需要它 | `/mtr` |
 | [TextAdvance](#textadvance) | 自動推進對話、接交任務、跳過過場動畫 | `/at` |
 | [SkipCutscene](#skipcutscene) | 跳過隨機任務「主線任務」的過場動畫 | `/sc` |
-| [vnavmesh](#vnavmesh) | 自動尋路並避開障礙，許多自動化插件都需要它 | `/vnav` |
+| [vnavmesh](#vnavmesh) | 已停止更新，請改用 MappingTheRealm。自動尋路並避開障礙 | `/vnav` |
 | [Lifestream](#lifestream) | 快速前往其他伺服器、都市傳送網、市場或房屋 | `/li` |
 
 ### 製作、採集與僱員
@@ -71,7 +72,7 @@
 | [Artisan](#artisan) | 自動製作，支援製作清單與半成品 | `/artisan` |
 | [GatherBuddy Reborn](#gatherbuddy-reborn) | 查採集點和魚的位置、時間、天氣，並可自動採集 | `/gbr` |
 | [Gather & Chill](#gather--chill) | 依清單自動採集，適合採掘師與園藝師 | `/gatherchill` |
-| [vsatisfy](#vsatisfy) | 自動完成老主顧交易 | `/vsatisfy` |
+| [Satisfier](#satisfier) | 自動完成老主顧交易 | `/vsatisfy` |
 | [AutoHook](#autohook) | 釣魚時自動提鉤，可依魚餌和魚種設定 | `/autohook` |
 | [Ice's Cosmic Exploration](#ices-cosmic-exploration) | 自動循環宇宙探索的任務 | `/ice` |
 | [AutoRetainer](#autoretainer) | 自動收取並重派僱員探險，支援多角色輪流 | `/ays` |
@@ -80,7 +81,7 @@
 
 | 插件 | 用途 | 主要指令 |
 |---|---|---|
-| [Gearsetter](#gearsetter) | 瀏覽各職業裝備，並列出可以升級的部位 | `/gup` |
+| [Gearsetter](#gearsetter) | 已停止更新，請改用 Stylist。瀏覽各職業裝備，並列出可以升級的部位 | `/gup` |
 | [Stylist](#stylist) | 一個指令把套裝更新成最佳裝備 | `/stylist` |
 | [Price Insight](#price-insight) | 滑鼠移到物品上就顯示市場價格 | `/priceinsight` |
 
@@ -132,12 +133,21 @@
 - **繁中版差異**：介面語言要在插件自己的設定裡選，不會跟著 Dalamud 切換：選「ChineseTraditional」。
 - **連結**：[說明與指令](https://github.com/lilasrepo/Splatoon#readme)｜[下載](https://github.com/lilasrepo/Splatoon/releases/latest)｜[原始 repo](https://github.com/PunishXIV/Splatoon)｜作者：NightmareXIV
 
+### Palantir
+
+Palace Pal 的後繼插件。利用玩家共同回報的資料，在深層迷宮標出已知的陷阱與埋藏的寶藏，也能顯示寶箱、傳送裝置、敵人的索敵範圍與小地圖。
+
+- **開始使用**：輸入 `/palantir` 開啟視窗並按下「連線」，進入深層迷宮後就會顯示標記。想要自動連線，可以在設定中勾選「啟動時自動連線」。
+- **注意**：連線後，你在深層迷宮發現的陷阱和寶藏位置會上傳到 Palantir 伺服器，和其他玩家共用。不連線時只會顯示本機已有的標記。
+- **連結**：[說明與指令](https://github.com/lilasrepo/Palantir#readme)｜[下載](https://github.com/lilasrepo/Palantir/releases/latest)｜[原始 repo](https://github.com/PunishXIV/Palantir)｜作者：kawaii、Ice
+
 ### Palace Pal
 
 在死者宮殿、天之御柱與正統優雷卡中，顯示陷阱與埋藏寶藏可能出現的位置。
 
 - **開始使用**：先安裝 Splatoon，再輸入 `/pal` 開啟設定。進入深層迷宮後會自動顯示標記。
 - **需要搭配**：[Splatoon](#splatoon)（在畫面上繪製標記）
+- **注意**：已停止更新，API14 改版時會從這個存放庫移除，請改用 [Palantir](https://github.com/lilasrepo/Palantir)。
 - **連結**：[說明與指令](https://github.com/lilasrepo/PalacePal#readme)｜[下載](https://github.com/lilasrepo/PalacePal/releases/latest)｜[原始 repo](https://github.com/PunishXIV/PalacePal)｜作者：Liza Carvelli
 
 ### Orbwalker
@@ -160,7 +170,7 @@
 
 - **開始使用**：先裝好需要搭配的插件，再輸入 `/qst` 開啟視窗並按下開始。
 - **需要搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，取代以前的 vnavmesh）；[TextAdvance](#textadvance)（自動推進對話與接交任務）；[Boss Mod](#boss-mod)（戰鬥與首領機制）
-- **可以搭配**：[Wrath Combo](#wrath-combo)（戰鬥時改用它的技能循環）；[AutoDuty](#autoduty)（任務需要的副本）；[Artisan](#artisan)（需要製作的任務）；[Gather & Chill](#gather--chill)（需要採集的任務）；[vsatisfy](#vsatisfy)（老主顧交易）；[Lifestream](#lifestream)（完成後回家、切換角色）；[AutoRetainer](#autoretainer)（多個角色輪流解任務）；[Stylist](#stylist)（自動換上更好的裝備）；[NotificationMaster](#notificationmaster)（在遊戲外顯示通知）
+- **可以搭配**：[Wrath Combo](#wrath-combo)（戰鬥時改用它的技能循環）；[AutoDuty](#autoduty)（任務需要的副本）；[Artisan](#artisan)（需要製作的任務）；[Gather & Chill](#gather--chill)（需要採集的任務）；[Satisfier](#satisfier)（老主顧交易）；[Lifestream](#lifestream)（完成後回家、切換角色）；[AutoRetainer](#autoretainer)（多個角色輪流解任務）；[Stylist](#stylist)（自動換上更好的裝備）；[NotificationMaster](#notificationmaster)（在遊戲外顯示通知）
 - **繁中版差異**：釣魚任務和自動購買任務物品需要的插件沒有繁中版，這些步驟要自己完成。
 - **連結**：[說明與指令](https://github.com/lilasrepo/Questionable#readme)｜[下載](https://github.com/lilasrepo/Questionable/releases/latest)｜[原始 repo](https://github.com/PunishXIV/Questionable)｜作者：liza、qstxiv 與眾多貢獻者
 
@@ -193,6 +203,7 @@
 自動移動角色並避開障礙物。多數人安裝它，是因為 AutoDuty、Ice's Cosmic Exploration 等插件需要它來尋路。
 
 - **開始使用**：安裝後不需要設定，其他插件會自動使用它。第一次進入某個區域時要先建立導航資料，請稍等一下。
+- **注意**：已停止更新，API14 改版時會從這個存放庫移除，請改用 [MappingTheRealm](https://github.com/lilasrepo/MappingTheRealm)。如果你使用 Ice's Cosmic Exploration，或 Boss Mod 的自動障礙地圖，請先保留 vnavmesh。
 - **連結**：[說明與指令](https://github.com/lilasrepo/ffxiv_navmesh#readme)｜[下載](https://github.com/lilasrepo/ffxiv_navmesh/releases/latest)｜[原始 repo](https://github.com/awgil/ffxiv_navmesh)｜作者：veyn
 
 ### Lifestream
@@ -222,21 +233,21 @@
 
 ### Gather & Chill
 
-依清單自動前往採集點採集物品，適合採掘師與園藝師。Questionable 和 vsatisfy 用它來採集需要的物品。
+依清單自動前往採集點採集物品，適合採掘師與園藝師。Questionable 和 Satisfier 用它來採集需要的物品。
 
 - **開始使用**：輸入 `/gatherchill` 開啟視窗，把物品加入清單後輸入 `/gatherchill start`。
 - **需要搭配**：[MappingTheRealm](#mappingtherealm)（自動移動，也可以改用 vnavmesh）
 - **可以搭配**：[vnavmesh](#vnavmesh)（沒有 MappingTheRealm 時用來移動）；[Artisan](#artisan)（接收製作清單需要的素材）；[Stylist](#stylist)（練級時自動換裝備）
 - **連結**：[說明與指令](https://github.com/lilasrepo/Gather-Chill#readme)｜[下載](https://github.com/lilasrepo/Gather-Chill/releases/latest)｜[原始 repo](https://github.com/LeontopodiumNivale14/Gather-Chill)｜作者：Ice
 
-### vsatisfy
+### Satisfier
 
 自動完成老主顧交易（Satisfy）：購買素材、製作或採集，再帶你去交貨。
 
 - **開始使用**：輸入 `/vsatisfy` 開啟視窗，選擇要交易的老主顧與方式。
 - **需要搭配**：[vnavmesh](#vnavmesh)（自動移動）
 - **可以搭配**：[Artisan](#artisan)（製作類交貨時需要）；[Gather & Chill](#gather--chill)（採集類交貨時需要）
-- **注意**：釣魚要自己來，可以搭配 AutoHook。
+- **注意**：釣魚要自己來，可以搭配 AutoHook。這個插件在安裝器中原本顯示為 vsatisfy，指令沒有改變。
 - **連結**：[說明與指令](https://github.com/lilasrepo/ffxiv_satisfy#readme)｜[下載](https://github.com/lilasrepo/ffxiv_satisfy/releases/latest)｜[原始 repo](https://github.com/awgil/ffxiv_satisfy)｜作者：veyn
 
 ### AutoHook
@@ -269,6 +280,7 @@
 瀏覽各職業可以使用的所有裝備，並檢查身上和背包裡有沒有更好的裝備。只會列出建議，不會改動套裝。
 
 - **開始使用**：輸入 `/gup` 檢查所有套裝，結果會顯示在聊天視窗。
+- **注意**：已停止更新，API14 改版時會從這個存放庫移除，請改用 [Stylist](https://github.com/lilasrepo/Stylist)。Stylist 會直接修改你的套裝。
 - **連結**：[說明與指令](https://github.com/lilasrepo/Gearsetter#readme)｜[下載](https://github.com/lilasrepo/Gearsetter/releases/latest)｜[原始 repo](https://github.com/VeraNala/Gearsetter)｜作者：Liza Carvelli
 
 ### Stylist

@@ -16,7 +16,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.1100-TC13/AntiAfkKick-Dalamud.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.1100-TC13/AntiAfkKick-Dalamud.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AntiAfkKick/releases/download/v2.1.0.1100-TC13/AntiAfkKick-Dalamud.zip",
-  "LastUpdate": 1798707298
+  "LastUpdate": 1798778934
 },
 {
   "Author": "Taurenkey (Puni.sh)",
@@ -35,7 +35,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.6.2-TC13/Artisan.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.6.2-TC13/Artisan.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Artisan/releases/download/v5.0.6.2-TC13/Artisan.zip",
-  "LastUpdate": 1798707298
+  "LastUpdate": 1798778935
 },
 {
   "Author": "Herculezz, erdelf",
@@ -54,7 +54,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.41001-TC13/AutoDuty.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.41001-TC13/AutoDuty.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AutoDuty/releases/download/v0.0.0.41001-TC13/AutoDuty.zip",
-  "LastUpdate": 1798707299
+  "LastUpdate": 1798778935
 },
 {
   "Author": "Det",
@@ -74,7 +74,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AutoHook/releases/download/v6.1.1.702-TC13/AutoHook.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoHook/releases/download/v6.1.1.702-TC13/AutoHook.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AutoHook/releases/download/v6.1.1.702-TC13/AutoHook.zip",
-  "LastUpdate": 1798707299
+  "LastUpdate": 1798778936
 },
 {
   "Author": "NightmareXIV, kawaii",
@@ -93,7 +93,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3005-TC13/AutoRetainer.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3005-TC13/AutoRetainer.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/AutoRetainer/releases/download/v4.6.2.3005-TC13/AutoRetainer.zip",
-  "LastUpdate": 1798707300
+  "LastUpdate": 1798778936
 },
 {
   "Author": "KangasZ",
@@ -112,7 +112,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.500-TC13/SkipCutscene.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.500-TC13/SkipCutscene.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/SkipCutscene/releases/download/v3.0.1.500-TC13/SkipCutscene.zip",
-  "LastUpdate": 1798707300
+  "LastUpdate": 1798778937
 },
 {
   "Author": "veyn",
@@ -131,15 +131,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.8.3103-TC13/BossMod.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.8.3103-TC13/BossMod.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_bossmod/releases/download/v7.5.8.3103-TC13/BossMod.zip",
-  "LastUpdate": 1798707301
+  "LastUpdate": 1798778938
 },
 {
   "Author": "veyn",
   "Name": "vnavmesh [TC api13]",
   "InternalName": "vnavmesh",
-  "AssemblyVersion": "1.2.3.1506",
-  "Description": "即將退役：請安裝 MappingTheRealm（MTR），再停用 vnavmesh。多數使用 vnavmesh 尋路的插件，MTR 都能接手。\n\n如果你使用 Ice's Cosmic Exploration，或 BossMod 的自動障礙地圖，請先保留 vnavmesh，它們目前仍需要它。\n\n自動移動角色的工具，能巧妙避開各種障礙物。\n\nRetiring soon: please install MappingTheRealm (MTR) and disable vnavmesh. MTR answers the navigation calls of most plugins that use vnavmesh.\n\nKeep vnavmesh for now if you use Ice's Cosmic Exploration or BossMod's automatic obstacle maps: they still need it.\n\nUtility to automatically move the character around in the world, skilfully avoiding any obstacles.",
-  "Punchline": "即將退役，請改用 MappingTheRealm（MTR）。",
+  "AssemblyVersion": "1.2.3.1508",
+  "Description": "已停止更新，API14 改版時會從這個存放庫移除。請安裝 MappingTheRealm（MTR），再停用 vnavmesh。多數使用 vnavmesh 尋路的插件，MTR 都能接手。\n\n如果你使用 Ice's Cosmic Exploration，或 BossMod 的自動障礙地圖，請先保留 vnavmesh，它們目前仍需要它。\n\n自動移動角色的工具，能巧妙避開各種障礙物。\n\nNo longer updated. It will be removed from this repository with the API14 update. Please install MappingTheRealm (MTR) and disable vnavmesh. MTR answers the navigation calls of most plugins that use vnavmesh.\n\nKeep vnavmesh for now if you use Ice's Cosmic Exploration or BossMod's automatic obstacle maps: they still need it.\n\nUtility to automatically move the character around in the world, skilfully avoiding any obstacles.",
+  "Punchline": "已停止更新，API14 改版時移除，請改用 MappingTheRealm（MTR）。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/ffxiv_navmesh",
   "DalamudApiLevel": 13,
@@ -147,10 +147,10 @@
     null
   ],
   "IconUrl": "https://raw.githubusercontent.com/awgil/ffxiv_navmesh/8dab2e675e51a03b1827d94e77616a8144892a72/icon2.png",
-  "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1506-TC13/vnavmesh.zip",
-  "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1506-TC13/vnavmesh.zip",
-  "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1506-TC13/vnavmesh.zip",
-  "LastUpdate": 1798707301
+  "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1508-TC13/vnavmesh.zip",
+  "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1508-TC13/vnavmesh.zip",
+  "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_navmesh/releases/download/v1.2.3.1508-TC13/vnavmesh.zip",
+  "LastUpdate": 1798778938
 },
 {
   "Author": "croizat",
@@ -169,7 +169,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.24206-TC13/Automaton.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.24206-TC13/Automaton.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv-bundleoftweaks/releases/download/v69.24206-TC13/Automaton.zip",
-  "LastUpdate": 1798707302
+  "LastUpdate": 1798778939
 },
 {
   "Author": "Kouzukii",
@@ -190,7 +190,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.5-TC13/PriceInsight.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.5-TC13/PriceInsight.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv-priceinsight/releases/download/v2.11.5.5-TC13/PriceInsight.zip",
-  "LastUpdate": 1798707302
+  "LastUpdate": 1798778939
 },
 {
   "Author": "The Combat Reborn Team",
@@ -216,7 +216,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.8.4005-TC13/GatherBuddyReborn.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.8.4005-TC13/GatherBuddyReborn.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/GatherBuddyReborn/releases/download/v7.5.8.4005-TC13/GatherBuddyReborn.zip",
-  "LastUpdate": 1798707303
+  "LastUpdate": 1798778940
 },
 {
   "Author": "Ice",
@@ -239,13 +239,13 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Gather-Chill/releases/download/v1.0.0.2002-TC13/GatherChill.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Gather-Chill/releases/download/v1.0.0.2002-TC13/GatherChill.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Gather-Chill/releases/download/v1.0.0.2002-TC13/GatherChill.zip",
-  "LastUpdate": 1798707303
+  "LastUpdate": 1798778940
 },
 {
   "Author": "veyn",
-  "Name": "vsatisfy [TC api13]",
+  "Name": "Satisfier [TC api13]",
   "InternalName": "vsatisfy",
-  "AssemblyVersion": "0.0.0.5302",
+  "AssemblyVersion": "0.0.0.5303",
   "Description": "自動完成老主顧交易的製作、採集與交貨流程。\n\nMake custom deliveries less annoying by automating the process.",
   "Punchline": "自動完成老主顧交易。",
   "ApplicableVersion": "any",
@@ -257,18 +257,18 @@
     "Satisfaction"
   ],
   "IconUrl": "https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/icons/vsatisfy.png",
-  "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_satisfy/releases/download/v0.0.0.5302-TC13/vsatisfy.zip",
-  "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_satisfy/releases/download/v0.0.0.5302-TC13/vsatisfy.zip",
-  "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_satisfy/releases/download/v0.0.0.5302-TC13/vsatisfy.zip",
-  "LastUpdate": 1798707304
+  "DownloadLinkInstall": "https://github.com/lilasrepo/ffxiv_satisfy/releases/download/v0.0.0.5303-TC13/vsatisfy.zip",
+  "DownloadLinkUpdate": "https://github.com/lilasrepo/ffxiv_satisfy/releases/download/v0.0.0.5303-TC13/vsatisfy.zip",
+  "DownloadLinkTesting": "https://github.com/lilasrepo/ffxiv_satisfy/releases/download/v0.0.0.5303-TC13/vsatisfy.zip",
+  "LastUpdate": 1798778941
 },
 {
   "Author": "Liza Carvelli",
   "Name": "Gearsetter [TC api13]",
   "InternalName": "Gearsetter",
-  "AssemblyVersion": "4.302",
-  "Description": "瀏覽各職業可用的所有裝備，並顯示可升級的選項。\n\nBrowse through all gear pieces available for each class/job and show possible upgrades",
-  "Punchline": "尋找可升級的裝備",
+  "AssemblyVersion": "4.304",
+  "Description": "已停止更新，API14 改版時會從這個存放庫移除。請改用 Stylist。請注意，Stylist 會直接修改你的套裝。\n\n瀏覽各職業可用的所有裝備，並顯示可升級的選項。\n\nNo longer updated. It will be removed from this repository with the API14 update. Please switch to Stylist. Note that Stylist changes your gearsets directly.\n\nBrowse through all gear pieces available for each class/job and show possible upgrades",
+  "Punchline": "已停止更新，API14 改版時移除，請改用 Stylist。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/Gearsetter",
   "DalamudApiLevel": 13,
@@ -277,10 +277,10 @@
     "gearsets"
   ],
   "IconUrl": "",
-  "DownloadLinkInstall": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.302-TC13/Gearsetter.zip",
-  "DownloadLinkUpdate": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.302-TC13/Gearsetter.zip",
-  "DownloadLinkTesting": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.302-TC13/Gearsetter.zip",
-  "LastUpdate": 1798707304
+  "DownloadLinkInstall": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.304-TC13/Gearsetter.zip",
+  "DownloadLinkUpdate": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.304-TC13/Gearsetter.zip",
+  "DownloadLinkTesting": "https://github.com/lilasrepo/Gearsetter/releases/download/v4.304-TC13/Gearsetter.zip",
+  "LastUpdate": 1798778941
 },
 {
   "Author": "Ice",
@@ -299,7 +299,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.706-TC13/ICE.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.706-TC13/ICE.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Ices-Cosmic-Exploration/releases/download/v1.0.0.706-TC13/ICE.zip",
-  "LastUpdate": 1798707305
+  "LastUpdate": 1798778942
 },
 {
   "Author": "NightmareXIV",
@@ -318,7 +318,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1308-TC13/Lifestream.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1308-TC13/Lifestream.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Lifestream/releases/download/v2.6.0.1308-TC13/Lifestream.zip",
-  "LastUpdate": 1798707305
+  "LastUpdate": 1798778942
 },
 {
   "Author": "Knightmore",
@@ -337,7 +337,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/MappingTheRealm/releases/download/v2.0.0.702-TC13/MappingTheRealm.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/MappingTheRealm/releases/download/v2.0.0.702-TC13/MappingTheRealm.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/MappingTheRealm/releases/download/v2.0.0.702-TC13/MappingTheRealm.zip",
-  "LastUpdate": 1798707306
+  "LastUpdate": 1798778943
 },
 {
   "Author": "UnknownX",
@@ -356,7 +356,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.2403-TC13/NoClippy.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.2403-TC13/NoClippy.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/NoClippy/releases/download/v0.5.0.2403-TC13/NoClippy.zip",
-  "LastUpdate": 1798707306
+  "LastUpdate": 1798778943
 },
 {
   "Author": "NightmareXIV",
@@ -375,7 +375,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1704-TC13/NotificationMaster.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1704-TC13/NotificationMaster.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/NotificationMaster/releases/download/v2.1.1.1704-TC13/NotificationMaster.zip",
-  "LastUpdate": 1798707307
+  "LastUpdate": 1798778944
 },
 {
   "Author": "kawaii, NightmareXIV, Wah",
@@ -394,15 +394,15 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1104-TC13/Orbwalker.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1104-TC13/Orbwalker.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Orbwalker/releases/download/v1.0.1.1104-TC13/Orbwalker.zip",
-  "LastUpdate": 1798707307
+  "LastUpdate": 1798778944
 },
 {
   "Author": "Liza Carvelli (Puni.sh)",
   "Name": "Palace Pal [TC api13]",
   "InternalName": "PalacePal",
-  "AssemblyVersion": "4.15.0.5",
-  "Description": "顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。\n\n需要 Splatoon 才能在畫面上顯示標記。\n\nShows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.",
-  "Punchline": "顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。",
+  "AssemblyVersion": "4.15.0.7",
+  "Description": "已停止更新，API14 改版時會從這個存放庫移除。請改用後繼插件 Palantir。\n\n顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。\n\n需要 Splatoon 才能在畫面上顯示標記。\n\nNo longer updated. It will be removed from this repository with the API14 update. Please switch to its successor, Palantir.\n\nShows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.",
+  "Punchline": "已停止更新，API14 改版時移除，請改用 Palantir。",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/lilasrepo/PalacePal",
   "DalamudApiLevel": 13,
@@ -413,10 +413,34 @@
     "splatoon"
   ],
   "IconUrl": "https://s3.puni.sh/media/plugin/32/icon-vrl2a8dqi3h.png",
-  "DownloadLinkInstall": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.5-TC13/PalacePal.zip",
-  "DownloadLinkUpdate": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.5-TC13/PalacePal.zip",
-  "DownloadLinkTesting": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.5-TC13/PalacePal.zip",
-  "LastUpdate": 1798707308
+  "DownloadLinkInstall": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.7-TC13/PalacePal.zip",
+  "DownloadLinkUpdate": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.7-TC13/PalacePal.zip",
+  "DownloadLinkTesting": "https://github.com/lilasrepo/PalacePal/releases/download/v4.15.0.7-TC13/PalacePal.zip",
+  "LastUpdate": 1798778945
+},
+{
+  "Author": "kawaii, Ice",
+  "Name": "Palantir [TC api13]",
+  "InternalName": "Palantir",
+  "AssemblyVersion": "0.0.0.904",
+  "Description": "PalacePal 的後繼插件，由新的作者製作。利用玩家共同回報的資料庫，在深層迷宮中標出已知的陷阱與埋藏的寶藏位置，也能顯示寶箱、傳送裝置與小地圖，並加入 Necrolens 的部分功能，標示敵人的索敵範圍。\n\nPalantir is a spiritual successor to PalacePal, the popular deep dungeon trap ESP plugin created by Liza Carvelli. It reveals the locations of previously recorded traps and Accursed Hoards from a crowdsourced database. Palantir also incorporates some of the mob aggro ESP features from Necrolens, by Jukka.",
+  "Punchline": "在深層迷宮中顯示陷阱、寶箱與埋藏的寶藏位置。",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/lilasrepo/Palantir",
+  "DalamudApiLevel": 13,
+  "Tags": [
+    "deep dungeon",
+    "palace of the dead",
+    "heaven-on-high",
+    "eureka orthos",
+    "pilgrim's traverse",
+    "necrolens"
+  ],
+  "IconUrl": "https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/icons/Palantir.png",
+  "DownloadLinkInstall": "https://github.com/lilasrepo/Palantir/releases/download/v0.0.0.904-TC13/Palantir.zip",
+  "DownloadLinkUpdate": "https://github.com/lilasrepo/Palantir/releases/download/v0.0.0.904-TC13/Palantir.zip",
+  "DownloadLinkTesting": "https://github.com/lilasrepo/Palantir/releases/download/v0.0.0.904-TC13/Palantir.zip",
+  "LastUpdate": 1798778945
 },
 {
   "Author": "Taurenkey (Puni.sh)",
@@ -436,13 +460,13 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.1202-TC13/PandorasBox.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.1202-TC13/PandorasBox.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/PandorasBox/releases/download/v1.7.0.1202-TC13/PandorasBox.zip",
-  "LastUpdate": 1798707308
+  "LastUpdate": 1798778945
 },
 {
   "Author": "the Puni.sh Quest Squad",
   "Name": "Questionable [TC api13]",
   "InternalName": "Questionable",
-  "AssemblyVersion": "16.1.0.1001",
+  "AssemblyVersion": "16.1.0.1101",
   "Description": "小小的任務助手，會盡可能自動完成任務。使用 MappingTheRealm 前往每個任務目標，並嘗試自動完成過程中的每個步驟。\n\n並非支援所有任務，最新清單請見任務日誌（/qst journal）。\n\n若你同意，Questionable 會回報每條任務路線是否成功，讓有問題的路線更快修好。它會先詢問，且不會傳送角色名稱、帳號或 IP 位址。\n\n必要 plugin：MappingTheRealm、TextAdvance\n戰鬥時建議使用：Boss Mod\n\nA tiny little quest helper plugin, which does quests for you automatically where possible. Uses MappingTheRealm to travel to every quest objective, and tries to automatically complete all steps along the way.\n\nNot all quests are supported, check the quest journal (/qst journal) for an updated list.\n\nIf you agree, Questionable shares whether each quest path worked, so broken paths get fixed sooner. It asks first, and never sends your character name, account or IP address.\n\nRequired Plugins: MappingTheRealm, TextAdvance\nRecommended for combat: Boss Mod",
   "Punchline": "小小的任務助手。",
   "ApplicableVersion": "any",
@@ -453,10 +477,10 @@
     "msq"
   ],
   "IconUrl": "https://puni.sh/api/plugins/icon/94",
-  "DownloadLinkInstall": "https://github.com/lilasrepo/Questionable/releases/download/v16.1.0.1001-TC13/Questionable.zip",
-  "DownloadLinkUpdate": "https://github.com/lilasrepo/Questionable/releases/download/v16.1.0.1001-TC13/Questionable.zip",
-  "DownloadLinkTesting": "https://github.com/lilasrepo/Questionable/releases/download/v16.1.0.1001-TC13/Questionable.zip",
-  "LastUpdate": 1798707309
+  "DownloadLinkInstall": "https://github.com/lilasrepo/Questionable/releases/download/v16.1.0.1101-TC13/Questionable.zip",
+  "DownloadLinkUpdate": "https://github.com/lilasrepo/Questionable/releases/download/v16.1.0.1101-TC13/Questionable.zip",
+  "DownloadLinkTesting": "https://github.com/lilasrepo/Questionable/releases/download/v16.1.0.1101-TC13/Questionable.zip",
+  "LastUpdate": 1798778946
 },
 {
   "Author": "Taurenkey, Kagekazu, Knightmore, kawaii, wah",
@@ -478,7 +502,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Saucy/releases/download/v2.3.0.201-TC13/Saucy.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Saucy/releases/download/v2.3.0.201-TC13/Saucy.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Saucy/releases/download/v2.3.0.201-TC13/Saucy.zip",
-  "LastUpdate": 1798707309
+  "LastUpdate": 1798778946
 },
 {
   "Author": "daemitus, croizat",
@@ -501,7 +525,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.2002-TC13/SomethingNeedDoing.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.2002-TC13/SomethingNeedDoing.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/SomethingNeedDoing/releases/download/v15.2002-TC13/SomethingNeedDoing.zip",
-  "LastUpdate": 1798707310
+  "LastUpdate": 1798778947
 },
 {
   "Author": "NightmareXIV",
@@ -521,7 +545,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3407-TC13/Splatoon.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3407-TC13/Splatoon.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Splatoon/releases/download/v3.9.2.3407-TC13/Splatoon.zip",
-  "LastUpdate": 1798707310
+  "LastUpdate": 1798778947
 },
 {
   "Author": "NightmareXIV",
@@ -540,7 +564,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/Stylist/releases/download/v1.0.0.1501-TC13/Stylist.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/Stylist/releases/download/v1.0.0.1501-TC13/Stylist.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/Stylist/releases/download/v1.0.0.1501-TC13/Stylist.zip",
-  "LastUpdate": 1798707311
+  "LastUpdate": 1798778948
 },
 {
   "Author": "NightmareXIV",
@@ -559,7 +583,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.104-TC13/TextAdvance.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.104-TC13/TextAdvance.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/TextAdvance/releases/download/v3.3.0.104-TC13/TextAdvance.zip",
-  "LastUpdate": 1798707311
+  "LastUpdate": 1798778948
 },
 {
   "Author": "Team Wrath",
@@ -585,7 +609,7 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2903-TC13/WrathCombo.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2903-TC13/WrathCombo.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/WrathCombo/releases/download/v1.0.4.2903-TC13/WrathCombo.zip",
-  "LastUpdate": 1798707312
+  "LastUpdate": 1798778949
 },
 {
   "Author": "daemitus, croizat",
@@ -605,6 +629,6 @@
   "DownloadLinkInstall": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.9.1-TC13/YesAlready.zip",
   "DownloadLinkUpdate": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.9.1-TC13/YesAlready.zip",
   "DownloadLinkTesting": "https://github.com/lilasrepo/YesAlready/releases/download/v1.15.9.1-TC13/YesAlready.zip",
-  "LastUpdate": 1798707312
+  "LastUpdate": 1798778949
 }
 ]
